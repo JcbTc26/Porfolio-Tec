@@ -1,7 +1,41 @@
+/* ======================================================
+   VARIABLES GLOBALES
+   Define los colores, sombras, radios y tamaños reutilizables
+   para mantener una paleta visual consistente en todo el portafolio.
+   ====================================================== */
+:root {
+  --bg-deep: #070b17;
+  --bg-mid: #120d2e;
+  --bg-soft: #1b1835;
+  --surface: rgba(15, 23, 42, 0.7);
+  --surface-strong: rgba(17, 24, 39, 0.9);
+  --card: rgba(15, 23, 42, 0.82);
+  --card-alt: rgba(30, 41, 59, 0.8);
+  --primary: #8b5cf6;
+  --primary-strong: #7c3aed;
+  --secondary: #38bdf8;
+  --accent: #22d3ee;
+  --text: #e2e8f0;
+  --text-soft: #cbd5e1;
+  --text-muted: #94a3b8;
+  --white: #f8fafc;
+  --border: rgba(148, 163, 184, 0.25);
+  --shadow-soft: 0 20px 50px rgba(15, 23, 42, 0.4);
+  --shadow-card: 0 14px 35px rgba(76, 29, 149, 0.28);
+  --radius: 22px;
+  --radius-sm: 12px;
+  --max-width: 1200px;
+}
+
+/* ======================================================
+   RESET Y BASE
+   Normaliza el comportamiento por defecto del navegador para
+   evitar inconsistencias entre navegadores y mejorar la base visual.
+   ====================================================== */
 * {
-  padding: 0;
-  margin: 0;
   box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 html {
@@ -9,31 +43,19 @@ html {
 }
 
 body {
+  min-height: 100vh;
   width: 100%;
-  min-height: 100svh;
-  background: linear-gradient(135deg, #000000, #240768);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(139, 92, 246, 0.32), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(56, 189, 248, 0.2), transparent 25%),
+    linear-gradient(135deg, var(--bg-deep), var(--bg-mid) 35%, var(--bg-soft));
+  color: var(--text);
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   display: flex;
   flex-direction: column;
-  padding: clamp(1rem, 4vw, 2rem);
+  gap: 1.5rem;
+  padding: clamp(1rem, 3vw, 2rem);
   overflow-x: hidden;
-}
-
-ul,
-figure,
-p {
-  margin: 0;
-  padding: 0;
-}
-
-li {
-  list-style-type: none;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
 }
 
 img {
@@ -41,62 +63,96 @@ img {
   max-width: 100%;
 }
 
-/* CABECERA */
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
+ul,
+ol {
+  list-style: none;
+}
+
+p,
+li,
+a,
+button {
+  font-size: clamp(0.95rem, 1vw + 0.6rem, 1.05rem);
+}
+
+#cabecera,
+#cuerpo,
+#pie {
+  width: min(100%, var(--max-width));
+  margin: 0 auto;
+}
+
+/* ======================================================
+   LAYOUT GENERAL
+   Define el ancho máximo del contenido y la estructura principal
+   del sitio para que se vea ordenado y centrado.
+   ====================================================== */
 #cabecera {
-  width: 100%;
   display: flex;
   flex-direction: column;
-  align-items: flex-start;
-  gap: clamp(1rem, 4vw, 2rem);
-  padding: 1rem 0;
+  align-items: stretch;
+  padding-top: 1rem;
 }
 
 .bloqueTitulos {
   width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
   min-width: 0;
 }
 
-/* FOTO */
-.contenedorFoto{
+/* ======================================================
+   ENCABEZADO Y HERO
+   Estilos del bloque de presentación personal: foto, nombre,
+   subtítulo y texto introductorio.
+   ====================================================== */
+.contenedorFoto {
   width: 100%;
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.etiquetaPerfil {
+  color: var(--secondary);
+  font-size: clamp(0.78rem, 1vw + 0.8rem, 1rem);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 700;
 }
 
 .foto {
-  width: clamp(100px, 3vw, 320px);
-  display: block;
-  object-fit: cover;
+  width: clamp(110px, 14vw, 220px);
+  aspect-ratio: 1;
   border-radius: 50%;
-
-  animation: flotar 3s ease-in-out infinite;
-
-  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
-
-  transition:
-    transform 0.4s ease,
-    filter 0.4s ease,
-    box-shadow 0.4s ease;
+  object-fit: cover;
+  border: 4px solid rgba(255, 255, 255, 0.18);
+  box-shadow: var(--shadow-card), 0 0 0 10px rgba(139, 92, 246, 0.12);
+  animation: float 4s ease-in-out infinite;
+  transition: transform 0.35s ease, filter 0.35s ease, box-shadow 0.35s ease;
 }
 
 .foto:hover {
-  animation-play-state: paused;
-
-  transform: scale(1.08) rotate(2deg);
-  filter: brightness(1.1) saturate(1.25);
-
-  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.45);
+  transform: scale(1.04) rotate(2deg);
+  filter: brightness(1.05) saturate(1.1);
+  box-shadow: 0 26px 52px rgba(76, 29, 149, 0.4), 0 0 0 12px rgba(56, 189, 248, 0.15);
 }
 
-@keyframes flotar {
+@keyframes float {
   0%,
   100% {
     transform: translateY(0);
   }
-
   50% {
-    transform: translateY(-15px);
+    transform: translateY(-10px);
   }
 }
 
@@ -108,416 +164,584 @@ img {
 
 .tituloPorfolio {
   width: 100%;
-  color: white;
-  font-size: clamp(1.5rem, 2vw, 3rem);
-  font-family: Verdana, Geneva, Tahoma, sans-serif;
-  font-weight: bold;
-  line-height: 1.1;
+  color: var(--white);
+  font-size: clamp(2.1rem, 4vw, 4rem);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.04em;
   text-align: left;
-  text-shadow: 2px 2px 10px white;
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.18);
   overflow-wrap: break-word;
   animation: titleGlow 2.8s ease-in-out infinite alternate;
+}
+
+@keyframes titleGlow {
+  from {
+    text-shadow: 0 0 16px rgba(255, 255, 255, 0.18), 0 0 26px rgba(139, 92, 246, 0.32);
+  }
+  to {
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.46), 0 0 36px rgba(56, 189, 248, 0.4);
+  }
 }
 
 .separadorNombre {
   width: 100%;
   height: 2px;
-  margin-top: 0.5rem;
-  background-color: white;
-  box-shadow: 1px 2px 3px white;
+  border: 0;
+  background: linear-gradient(90deg, rgba(139, 92, 246, 0.9), rgba(56, 189, 248, 0.9), rgba(255, 255, 255, 0.8));
+  border-radius: 999px;
+  box-shadow: 0 0 18px rgba(139, 92, 246, 0.28);
 }
 
 .info {
-  width: 100%;
-  max-width: 70ch;
-  color: white;
-  font-size: clamp(0.75rem, 2.5vw, 1rem);
-  line-height: 1.5;
-  margin-top: 0.7rem;
-  font-weight: bold;
-  text-shadow: 1px 1px 6px rgba(255, 255, 255, 0.7);
-  text-align: justify;
+  width: min(100%, 70ch);
+  color: var(--text-soft);
+  font-size: clamp(1rem, 1vw + 0.65rem, 1.12rem);
+  line-height: 1.7;
+  text-align: left;
   overflow-wrap: break-word;
 }
-.accionesPerfil{
+
+/* ======================================================
+   BOTONES Y ACCIONES
+   Estilos para los enlaces principales del perfil y los botones
+   de acción, con interacción visual clara.
+   ====================================================== */
+.accionesPerfil {
   width: 100%;
-  text-align: center;
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  justify-content: space-around;
-  border: 1px whitesmoke solid;
-  border-radius: 10px;
-  padding: 10px;
-  margin-top: 10px;
-  transition: box-shadow 0.4s ease, transform 0.4s ease;
+  justify-content: center;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: rgba(15, 23, 42, 0.32);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
 }
 
 .accionesPerfil:hover {
-  transform: translateY(-4px);
-
-  box-shadow:
-    0 0 40px rgba(59, 130, 246, 0.8),
-    0 0 90px rgba(139, 92, 246, 0.5);
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.55);
+  box-shadow: 0 0 0 1px rgba(56, 189, 248, 0.2), 0 16px 30px rgba(56, 189, 248, 0.12);
 }
-.perfil{
+
+.perfil,
+.botonPrincipal,
+.botonSecundario {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: auto;
-  max-width: max-content;
-  padding: 5px 20px;
-  white-space: nowrap;
-  background-color: black;
-  color: white;
-  border-radius: 10px;
-  box-shadow: 2px 3px 5px gray;
-
+  min-height: 44px;
+  padding: 0.7rem 1.2rem;
+  border-radius: 999px;
+  font-weight: 700;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease, border-color 0.2s ease;
 }
 
-#tituloHerramientas{
-  color: gray;
-  font-size: clamp(1rem, 1vw, 1.5rem);
+.perfil,
+.botonPrincipal {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: var(--white);
+  box-shadow: 0 10px 26px rgba(124, 58, 237, 0.35);
 }
 
-/* CENTRO LOGOS HABILIDAD */
-.logoHabilidad {
-  order: -1;
-  width: clamp(1.5rem, 5vw, 2.2rem);
-  height: clamp(1.5rem, 5vw, 2.2rem);
-  object-fit: contain;
-  flex-shrink: 0;
-  border-radius: 50%;
-  filter: drop-shadow(0 0 0.4rem rgba(255, 255, 255, 0.4));
+.perfil:hover,
+.botonPrincipal:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 18px 30px rgba(124, 58, 237, 0.42);
 }
 
-/* SEPARADORES */
+.botonSecundario {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(15, 23, 42, 0.4);
+  color: var(--white);
+}
+
+.botonSecundario:hover {
+  transform: translateY(-2px);
+  border-color: rgba(56, 189, 248, 0.7);
+  background: rgba(56, 189, 248, 0.12);
+}
 
 .separador {
-  width: 100%;
+  width: min(100%, var(--max-width));
   height: 1px;
-  background-color: lightgrey;
+  margin: 0 auto;
+  border: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
 }
 
-/* CUERPO */
-
+/* ======================================================
+   SECCIONES DEL CONTENIDO
+   Estilos para cada bloque de información del portafolio.
+   Aquí se definen los paneles principales y su apariencia visual.
+   ====================================================== */
 #cuerpo {
-  width: 100%;
-  padding: 1rem 0;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  gap: 1rem;
+  align-items: stretch;
+  gap: 1.25rem;
+  padding-bottom: 1rem;
 }
-
-/* Te funciona con tu HTML actual usando id.
-   También queda preparado por si luego cambias a class="contentLog". */
 
 #contentLog,
 .contentLog {
   width: 100%;
-  height: auto;
-  min-height: 8rem;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  border: 1px gray solid;
-  background: linear-gradient(135deg, #dbcece, #8d76c2, rgb(56, 56, 56));
-  border-radius: 20px;
-  padding: clamp(1rem, 4vw, 1.5rem);
-  margin-top: 1rem;
-  box-shadow: 0px 3px 5px lightgray;
+  align-items: stretch;
+  gap: 1rem;
+  border: 1px solid var(--border);
+  background: linear-gradient(180deg, rgba(17, 24, 39, 0.88), rgba(17, 24, 39, 0.7));
+  border-radius: var(--radius);
+  padding: clamp(1rem, 2vw, 1.6rem);
+  box-shadow: var(--shadow-soft);
+  backdrop-filter: blur(8px);
 }
 
-/* TÍTULOS */
-
-#subtitulo,
 .subtitulo {
-  color: white;
-  text-align: center;
-  text-shadow: 2px 5px 5px white;
-  margin-bottom: 1rem;
-  font-size: clamp(1.2rem, 6vw, 3rem);
-  font-weight: bold;
+  color: var(--white);
+  font-size: clamp(1.5rem, 2vw + 1rem, 2.6rem);
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: left;
 }
 
-/* LOGOS DESARROLLO */
+.textoSeccion,
+.descripcionProyecto,
+.aprendizajeProyecto,
+.listaContacto li,
+.listaHerramientas p,
+.listaT,
+.info,
+.lista {
+  color: var(--text-soft);
+  line-height: 1.7;
+}
 
+/* ======================================================
+   TECNOLOGÍAS
+   Estilos para la sección de iconos y tecnologías dominadas.
+   Incluye hover visual y distribución responsive de los logotipos.
+   ====================================================== */
 .logosPro {
   width: 100%;
 }
+.logo-Ia {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: clamp(3rem, 6vw, 4.2rem);
+  min-width: clamp(3rem, 6vw, 4.2rem);
+  flex-shrink: 0;
+}
 
-#menuLogoSlide,
+.logo-Ia .logoHabilidad {
+  width: clamp(2rem, 5vw, 2.8rem);
+  height: clamp(2rem, 5vw, 2.8rem);
+  object-fit: contain;
+  border-radius: 50%;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.1));
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
 .menuLogoSlide {
   width: 100%;
   display: flex;
+  flex-wrap: nowrap;
   justify-content: center;
   align-items: center;
-  gap: clamp(0.6rem, 3vw, 1rem);
-  flex-wrap: wrap;
+  gap: clamp(0.5rem, 1.5vw, 1rem);
+  overflow-x: auto;
+  margin: 0;
+  padding: 0.25rem 0;
+  scrollbar-width: thin;
+}
+
+.menuLogoSlide li {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
 }
 
 .enlacesLogos {
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  min-width: clamp(2.2rem, 7vw, 3rem);
+  min-height: clamp(2.2rem, 7vw, 3rem);
   border-radius: 50%;
-  transition: opacity 0.5s ease, transform 0.35s ease;
+  transition: transform 0.25s ease, opacity 0.25s ease;
 }
 
+.card1,
 .cardImg1 {
-  width: clamp(2rem, 8vw, 3rem);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.card1 {
-  background-color: transparent;
-  border: none;
-  transition: transform 1s ease;
+.cardImg1 {
+  width: clamp(3rem, 8vw, 4rem);
+  height: clamp(3rem, 8vw, 4rem);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 .logosTec {
-  width: clamp(1.7rem, 8vw, 2.8rem);
-  height: clamp(1.7rem, 8vw, 2.8rem);
+  width: clamp(2rem, 7vw, 2.8rem);
+  height: clamp(2rem, 7vw, 2.8rem);
   object-fit: contain;
   border-radius: 50%;
-  box-shadow: 0 0 10px rgba(255, 255, 255, 0.35);
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.12));
   transition: transform 0.35s ease, box-shadow 0.35s ease, filter 0.35s ease;
 }
 
 .logosTec:hover {
-  transform: translateY(-0.4rem) scale(1.18) rotate(6deg);
-  box-shadow:
-    0 0 10px rgba(255, 255, 255, 0.9),
-    0 0 25px rgba(111, 66, 193, 0.9),
-    0 0 45px rgba(13, 202, 240, 0.6);
-  filter: brightness(1.2) saturate(1.4);
+  transform: translateY(-4px) scale(1.1) rotate(6deg);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.26), 0 0 32px rgba(139, 92, 246, 0.28);
+  filter: brightness(1.12) saturate(1.2);
 }
 
 #menuLogoSlide:hover .enlacesLogos,
 .menuLogoSlide:hover .enlacesLogos {
-  opacity: 0.25;
+  opacity: 0.45;
 }
 
 #menuLogoSlide .enlacesLogos:hover,
 .menuLogoSlide .enlacesLogos:hover {
   opacity: 1;
-  transform: scale(1.05);
+  transform: scale(1.06);
 }
 
-/* LISTA TECNOLOGÍAS */
-
+/* ======================================================
+   LISTA DE TECNOLOGÍAS
+   Define la caja con los conocimientos y habilidades técnicas.
+   ====================================================== */
 #listaContenedor {
   width: 100%;
-  margin-top: 1rem;
-  background: linear-gradient(190deg, #000000, #240768);
-  border-radius: 10px;
-  box-shadow: 2px 1px 5px white;
+  background: linear-gradient(180deg, rgba(17, 24, 39, 0.7), rgba(32, 20, 61, 0.8));
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  border-radius: 16px;
+  padding: 1rem;
 }
 
 .listaApli {
-  width: 100%;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 0.5rem;
-  text-align: center;
-  padding: 2rem;
+  gap: 0.75rem;
 }
 
 .listaT {
-  color: white;
-  font-size: clamp(1rem, 3vw, 2rem);
-  font-weight: bold;
-  text-align: left;
-  overflow-wrap: break-word;
+  color: var(--white);
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-/* FOOTER */
-
-#pie {
-  width: 100%;
-  min-height: 10vh;
-  display: flex;
-  align-items: center;
+/* ======================================================
+   HERRAMIENTAS COMPLEMENTARIAS
+   Estilos para las tarjetas que describen herramientas y tecnologías
+   adicionales usadas en el desarrollo y en ecommerce.
+   ====================================================== */
+.listaHerramientas {
+  display: grid;
   gap: 1rem;
-  padding: 1rem 0;
 }
 
-.lista {
-  color: white;
-  width: 50%;
-  font-size: clamp(0.65rem, 2.5vw, 0.9rem);
-  line-height: 1.4;
-  overflow-wrap: break-word;
-}
-
-#marcoLogosRedes {
-  width: 50%;
+.herramienta {
   display: flex;
-  justify-content: flex-end;
-  align-items: center;
-  gap: 1.5rem;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.05);
 }
 
-.redesSociale {
-  width: 100%;
-}
-
-.logoSocial {
-  width: clamp(1.7rem, 5vw, 2.5rem);
-  height: auto;
+.logoHabilidad {
+  width: clamp(2rem, 5vw, 2.8rem);
+  height: clamp(2rem, 5vw, 2.8rem);
   object-fit: contain;
+  border-radius: 50%;
+  flex-shrink: 0;
+  filter: drop-shadow(0 0 12px rgba(255, 255, 255, 0.1));
   transition: transform 0.3s ease, filter 0.3s ease;
 }
 
-.logoSocial:hover {
-  transform: translateY(-0.2rem) scale(1.12);
-  filter: drop-shadow(0 0 0.5rem rgba(255, 255, 255, 0.8));
+.textoHerramienta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
 }
 
-.marcoLogos {
-  width: 100%;
-}
-.proyecto{
-  width: 100%;
-  margin: 1rem;
+.textoHerramienta h3,
+.tituloProyecto {
+  color: var(--white);
+  font-weight: 700;
 }
 
-
-/* LINKS FINALES APARTADO CONTACTO */
-.perfil:hover{
-  transform: translateY(8px);
-  color: white;
-}
-
-.linksContacto:hover{
-  transform: rotate(1.1);
-}
-
-.contacto:hover{
-  color: lightgrey;
-  text-shadow: 2px 5px 5px black;
-}
-
-/* BOTONES PROYECTO */
-
-.botonesProyecto{
+/* ======================================================
+   PROYECTOS
+   Estilos para la sección de trabajos realizados, con tarjetas,
+   etiquetas y botones de navegación hacia demos o repositorios.
+   ====================================================== */
+.proyecto {
   width: 100%;
   display: flex;
   flex-direction: column;
-  margin-top: 1rem;
-  gap: 0.5rem;
+  gap: 0.9rem;
+  padding: 1.1rem;
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(15, 23, 42, 0.78), rgba(15, 23, 42, 0.58));
+  border: 1px solid rgba(148, 163, 184, 0.14);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
 }
-.botonPrincipal, .perfil{
+
+.tituloProyecto a {
+  color: var(--white);
+  font-size: clamp(1.2rem, 1vw + 0.9rem, 1.6rem);
+  transition: color 0.2s ease;
+}
+
+.tituloProyecto a:hover,
+.contacto:hover {
+  color: var(--secondary);
+}
+
+.tecnologiasProyecto {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.tecnologiasProyecto li {
+  padding: 0.45rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(139, 92, 246, 0.12);
+  border: 1px solid rgba(139, 92, 246, 0.26);
+  color: var(--text-soft);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.botonesProyecto {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.5rem;
+}
+
+/* ======================================================
+   CONTACTO Y FOOTER
+   Define el estilo de la información de contacto, redes sociales
+   y pie de página del portfolio.
+   ====================================================== */
+.listaContacto {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.listaContacto li {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  align-items: baseline;
+}
+
+.listaContacto strong {
+  color: var(--white);
+}
+
+.contacto {
+  position: relative;
+  color: var(--secondary);
+  transition: color 0.2s ease;
+}
+
+#pie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.5rem;
+}
+
+.lista {
+  width: 60%;
+  color: var(--text-soft);
+  font-size: clamp(0.8rem, 3vw, 0.95rem);
+}
+
+#marcoLogosRedes {
+  width: 40%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 1rem;
+}
+
+#marcoLogosRedes li {
+  display: inline-flex;
+}
+
+.linksContacto {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: auto;
-  max-width: max-content;
-  padding: 5px 20px;
-  white-space: nowrap;
-  background-color: black;
-  color: white;
-  border-radius: 10px;
-  box-shadow: 2px 3px 5px gray;
-}
-.botonPrincipal:hover, .perfil:hover{
-  background-color: #2563eb;
-  transform: translateY(-4px);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
-  box-shadow: 2px 3px 5px black;
-}
-.botonSecundario{
-  width: fit-content;
-  border:1px #240768 solid;
-  border-radius: 10px;
-  padding:3px 6px;
-
-}
-.botonSecundario:hover{
-  background-color: #2563eb;
-  transform: translateY(-4px);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.25);
-  box-shadow: 2px 3px 5px black;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
-/* MOVIMIENTO AL HACER SCROLL */
+.linksContacto:hover {
+  transform: translateY(-3px) scale(1.04);
+  border-color: rgba(56, 189, 248, 0.5);
+  box-shadow: 0 12px 28px rgba(56, 189, 248, 0.2);
+}
 
+.logoSocial {
+  width: 1.4rem;
+  height: 1.4rem;
+  object-fit: contain;
+}
+
+/* ======================================================
+   ANIMACIONES Y EFECTOS
+   Añade movimiento sutil para mejorar la experiencia visual sin
+   afectar la legibilidad ni la carga del sitio.
+   ====================================================== */
 .contentLog {
   opacity: 0;
-  transform: translateY(80px);
-
-  animation: aparecer linear both;
+  transform: translateY(40px);
+  animation: appear linear both;
   animation-timeline: view();
-  animation-range: entry 0% cover 40%;
+  animation-range: entry 0% cover 35%;
 }
 
-@keyframes aparecer {
+@keyframes appear {
   from {
     opacity: 0;
-    transform: translateY(80px);
+    transform: translateY(40px);
   }
-
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
 
-/* ANIMACIONES */
-
-@keyframes titleGlow {
-  from {
-    text-shadow:
-      1px 1px 6px rgba(255, 255, 255, 0.55),
-      0 0 10px rgba(111, 66, 193, 0.5);
-  }
-
-  to {
-    text-shadow:
-      2px 2px 10px rgba(255, 255, 255, 0.95),
-      0 0 22px rgba(13, 202, 240, 0.55);
-  }
-}
-
-/* RESPONSIVE */
-
+/* ======================================================
+   RESPONSIVE DESIGN
+   Ajustes para tabletas y móviles, manteniendo la legibilidad,
+   la estructura y la estética visual en pantallas pequeñas.
+   ====================================================== */
 @media (max-width: 768px) {
-  #cabecera {
-    flex-direction: column;
+  body {
+    padding: 1rem;
   }
 
-  .bloqueTitulos,
-  .bloqueHabilidades {
-    width: 100%;
-  }
-
-  .bloqueHabilidades {
-    justify-content: flex-start;
-  }
-
-  .listaHabilidades {
+  .logo-Ia {
     flex-direction: row;
-    flex-wrap: wrap;
     justify-content: flex-start;
+    width: auto;
+    min-width: 0;
   }
 
-  .habilidad {
-    width: fit-content;
+  .menuLogoSlide {
+    justify-content: flex-start;
+    gap: 0.7rem;
+    overflow-x: auto;
   }
 
-  .info {
+  .contenedorFoto {
+    align-items: flex-start;
+  }
+
+  .tituloPorfolio {
     text-align: left;
   }
 
+  .info {
+    width: 100%;
+    text-align: left;
+  }
+
+  .accionesPerfil,
+  .botonesProyecto {
+    justify-content: flex-start;
+  }
+
   #pie {
+    flex-direction: column;
     align-items: flex-start;
   }
+
+  .lista,
+  #marcoLogosRedes {
+    width: 100%;
+  }
+
+  #marcoLogosRedes {
+    justify-content: flex-start;
+  }
 }
+
+@media (max-width: 480px) {
+  .menuLogoSlide {
+    justify-content: flex-start;
+    gap: 0.5rem;
+  }
+
+  .cardImg1 {
+    width: clamp(2.4rem, 12vw, 3rem);
+    height: clamp(2.4rem, 12vw, 3rem);
+  }
+
+  .logo-Ia,
+  .logosTec {
+    width: clamp(1.7rem, 8vw, 2.2rem);
+    height: clamp(1.7rem, 8vw, 2.2rem);
+  }
+
+  .herramienta {
+    flex-direction: column;
+  }
+
+  .listaContacto li,
+  .tecnologiasProyecto {
+    align-items: flex-start;
+  }
+
+  .perfil,
+  .botonPrincipal,
+  .botonSecundario {
+    width: 100%;
+  }
+
+  .accionesPerfil,
+  .botonesProyecto {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
+
 
 @media (max-width: 480px) {
   body {
