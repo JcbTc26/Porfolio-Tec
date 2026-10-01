@@ -624,6 +624,29 @@ button {
 }
 
 /* ======================================================
+  IMÁGENES DE PROYECTOS
+  Estilos para las imágenes de vista previa de los proyectos,
+   ====================================================== */
+.enlaceImagenProyecto {
+  display: block;
+  margin-bottom: 1.25rem;
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.imagenProyecto {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+  border-radius: 14px;
+  transition: transform 0.25s ease;
+}
+
+.enlaceImagenProyecto:hover .imagenProyecto {
+  transform: scale(1.02);
+}
+/* ======================================================
    ANIMACIONES Y EFECTOS
    Añade movimiento sutil para mejorar la experiencia visual sin
    afectar la legibilidad ni la carga del sitio.

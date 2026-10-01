@@ -2,490 +2,964 @@
 <html lang="es">
 
 <head>
-  <!-- Meta y enlaces generales -->
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description"
-    content="Portfolio de José Carlos Sosa Medina. Desarrollador frontend especializado en HTML, CSS, JavaScript, Angular, Bootstrap y Shopify." />
-  <meta name="theme-color" content="#240768" />
-  <title>José Carlos Sosa Medina | Frontend Developer</title>
 
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
-  <link rel="stylesheet" href="css/style.css" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
 
-  <link rel="icon" type="image/svg+xml " href="assets/svg/developer-ia-favicon.svg">
+  <meta
+    name="description"
+    content="Portfolio de José Carlos Sosa Medina, desarrollador frontend junior en Madrid. Proyectos de desarrollo web, ecommerce, HTML, CSS, JavaScript, Shopify y WordPress."
+  />
+
+  <meta
+    name="robots"
+    content="index, follow"
+  />
+
+  <meta
+    name="theme-color"
+    content="#240768"
+  />
+
+  <title>José Carlos Sosa Medina | Frontend Developer Junior</title>
+
+  <!-- Open Graph -->
+  <meta
+    property="og:title"
+    content="José Carlos Sosa Medina | Frontend Developer Junior"
+  />
+
+  <meta
+    property="og:description"
+    content="Portfolio de desarrollo web, frontend y ecommerce con proyectos reales y tecnologías web."
+  />
+
+  <meta
+    property="og:url"
+    content="https://porfoliojcdev.netlify.app/"
+  />
+
+  <meta
+    property="og:type"
+    content="website"
+  />
+
+  <meta
+    property="og:locale"
+    content="es_ES"
+  />
+
+  <!-- Activa esta etiqueta cuando tengas creada la imagen de vista previa -->
+  <!--
+  <meta
+    property="og:image"
+    content="https://porfoliojcdev.netlify.app/assets/img/portfolio-preview.webp"
+  />
+  -->
+
+  <!-- Bootstrap -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+    crossorigin="anonymous"
+  />
+
+  <!-- CSS -->
+  <link
+    rel="stylesheet"
+    href="css/style.css"
+  />
+
+  <!-- Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="assets/svg/developer-ia-favicon.svg"
+  />
 </head>
 
 <body>
-  <!-- Encabezado principal -->
+
+  <a
+    href="#cuerpo"
+    class="visually-hidden-focusable"
+  >
+    Ir al contenido principal
+  </a>
+
+  <!-- CABECERA -->
   <header id="cabecera">
+
     <div class="bloqueTitulos">
+
       <div class="contenedorFoto">
         <p class="etiquetaPerfil">Frontend Developer Junior</p>
-        <img src="assets/img/FOTO.png" alt="Retrato de José Carlos Sosa Medina" class="foto" loading="eager"
-          decoding="async" />
+
+        <img
+          src="assets/img/FOTO.png"
+          alt="José Carlos Sosa Medina"
+          class="foto"
+          loading="eager"
+          decoding="async"
+        />
       </div>
 
       <h1 class="tituloPorfolio">José Carlos Sosa Medina</h1>
 
-      <div class="separadorNombre" aria-hidden="true"></div>
+      <div
+        class="separadorNombre"
+        aria-hidden="true"
+      ></div>
 
       <p class="info">
-        Soy desarrollador frontend con experiencia creando interfaces web modernas,
-        responsive y centradas en la experiencia de usuario utilizando HTML, CSS,
-        JavaScript, Angular, Bootstrap y Shopify.
+        Desarrollador frontend junior orientado a la creación de interfaces
+        responsive, desarrollo web y ecommerce con HTML, CSS, JavaScript,
+        Shopify y WordPress.
       </p>
 
       <p class="info">
-        Me gusta aprender desarrollando proyectos reales, mejorar continuamente mi
-        código y seguir creciendo profesionalmente dentro del desarrollo web y el
-        ecommerce.
+        Desarrollo proyectos centrados en usabilidad, diseño adaptable y
+        experiencia de usuario, combinando programación frontend con
+        conocimientos de ecommerce y herramientas digitales.
       </p>
 
-      <nav class="accionesPerfil" aria-label="Enlaces principales del perfil">
-        <a href="#proyectos" class="botones perfil">Ver proyectos</a>
-        <a href="#contacto" class="botones perfil">Contactar</a>
-        <a href="assets/cv/JOSÉ CARLOS SOSA MEDINA CV.pdf" class="botones perfil" download>
-          Descargar CV
+      <nav
+        class="accionesPerfil"
+        aria-label="Enlaces principales"
+      >
+        <a
+          href="#proyectos"
+          class="botones perfil"
+        >
+          Ver proyectos
+        </a>
+
+        <a
+          href="#contacto"
+          class="botones perfil"
+        >
+          Contactar
+        </a>
+
+        <a
+          href="assets/cv/JOSÉ CARLOS SOSA MEDINA CV.pdf"
+          class="botones perfil"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Ver CV
         </a>
       </nav>
+
     </div>
+
   </header>
 
   <hr class="separador" />
 
-  <!-- Contenido principal -->
   <main id="cuerpo">
-    <!-- Sobre mí -->
-    <section class="contentLog" id="sobre-mi" aria-labelledby="sobre-mi-title">
-      <h2 class="subtitulo" id="sobre-mi-title">Sobre mí</h2>
 
-      <p class="textoSeccion">
-        Me estoy formando como desarrollador frontend, enfocándome en crear páginas
-        web bien estructuradas, adaptadas a dispositivos móviles y con una
-        experiencia visual cuidada.
-      </p>
+    <!-- PROYECTOS -->
+    <section
+      class="contentLog"
+      id="proyectos"
+      aria-labelledby="proyectos-title"
+    >
+      <h2
+        class="subtitulo"
+        id="proyectos-title"
+      >
+        Proyectos
+      </h2>
 
-      <p class="textoSeccion">
-        Me gusta aprender construyendo proyectos reales, mejorar el código poco a
-        poco y entender cómo se combinan HTML, CSS y JavaScript para crear
-        interfaces útiles. También estoy ampliando conocimientos en Shopify,
-        ecommerce y herramientas digitales.
-      </p>
-    </section>
-
-    <!-- Tecnologías -->
-    <section class="contentLog" id="tecnologias" aria-labelledby="tecnologias-title">
-      <h2 class="subtitulo" id="tecnologias-title">Tecnologías</h2>
-
-      <section class="logosPro" aria-label="Logos de tecnologías frontend">
-        <ul class="menuLogoSlide">
-          <li>
-            <a href="#html" class="enlacesLogos" aria-label="HTML5">
-              <span class="card1 cardImg1">
-                <img src="assets/svg/html5.svg" class="logos logosTec" alt="Logo de HTML5" loading="lazy"
-                  decoding="async" />
-              </span>
-            </a>
-          </li>
-
-          <li>
-            <a href="#javascript" class="enlacesLogos" aria-label="JavaScript">
-              <span class="card1 cardImg1">
-                <img src="assets/svg/javascript.svg" class="logos logosTec" alt="Logo de JavaScript" loading="lazy"
-                  decoding="async" />
-              </span>
-            </a>
-          </li>
-
-          <li>
-            <a href="#css" class="enlacesLogos" aria-label="CSS3">
-              <span class="card1 cardImg1">
-                <img src="assets/svg/css.svg" class="logos logosTec" alt="Logo de CSS3" loading="lazy"
-                  decoding="async" />
-              </span>
-            </a>
-          </li>
-
-          <li>
-            <a href="#angular" class="enlacesLogos" aria-label="Angular">
-              <span class="card1 cardImg1">
-                <img src="assets/svg/angular-icon.webp" class="logos logosTec" alt="Logo de Angular" loading="lazy"
-                  decoding="async" />
-              </span>
-            </a>
-          </li>
-
-          <li>
-            <a href="#bootstrap" class="enlacesLogos" aria-label="Bootstrap">
-              <span class="card1 cardImg1">
-                <img src="assets/svg/bootstrap.svg" class="logos logosTec" alt="Logo de Bootstrap" loading="lazy"
-                  decoding="async" />
-              </span>
-            </a>
-          </li>
-
-          <li>
-            <a href="#github" class="enlacesLogos" aria-label="GitHub">
-              <span class="card1 cardImg1">
-                <img src="assets/svg/github_dark.svg" class="logos logosTec" alt="Logo de GitHub" loading="lazy"
-                  decoding="async" />
-              </span>
-            </a>
-          </li>
-        </ul>
-      </section>
-
-      <div id="listaContenedor">
-        <ul class="listaApli">
-          <li class="listaT" id="html">
-            <strong>HTML:</strong> estructura semántica, formularios y organización
-            del contenido.
-          </li>
-
-          <li class="listaT" id="css">
-            <strong>CSS:</strong> diseño responsive, Flexbox, Grid, animaciones y
-            mobile-first.
-          </li>
-
-          <li class="listaT" id="javascript">
-            <strong>JavaScript:</strong> eventos, DOM, funciones, arrays, objetos e
-            interacción básica.
-          </li>
-
-          <li class="listaT" id="angular">
-            <strong>Angular:</strong> componentes, estructura de proyecto, rutas y
-            bases de SPA.
-          </li>
-
-          <li class="listaT" id="bootstrap">
-            <strong>Bootstrap:</strong> maquetación rápida, componentes y diseño
-            adaptable.
-          </li>
-
-          <li class="listaT" id="github">
-            <strong>GitHub:</strong> control de versiones, repositorios y publicación
-            de proyectos.
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- Herramientas -->
-    <section class="contentLog" id="herramientas" aria-labelledby="herramientas-title">
-      <h2 class="subtitulo" id="herramientas-title">Herramientas complementarias</h2>
-
-      <ul class="listaHerramientas">
-        <li class="herramienta">
-      
-              <div class="logo-Ia">
-            <img src="assets/img/Wordpress_Blue_logo.png" alt="Logo de WordPress" class="logoHabilidad" loading="lazy"
-              decoding="async" />
-            <img src="assets/svg/shopify.png" alt="Logo de Shopify" class="logoHabilidad" loading="lazy"
-              decoding="async" />
-          </div>
-
-          <div class="textoHerramienta">
-            <h3>Shopify - WordPress</h3>
-            <p>
-              Experiencia práctica con Shopify y WordPress: personalización de temas y plantillas, gestión de productos
-              y contenidos, estructuración de páginas, maquetación responsive y mejoras visuales orientadas a UX,
-              conversión y ecommerce.
-            </p>
-          </div>
-        </li>
-
-        <li class="herramienta">
-
-          <div class="logo-Ia">
-            <img src="assets/svg/klaviyo.png" alt="Logo de Klaviyo" class="logoHabilidad" loading="lazy"
-              decoding="async" />
-            <img src="assets/img/FBADS.png" alt="Logo de Facebook Ads" class="logoHabilidad" loading="lazy"
-              decoding="async" />
-          </div>
-
-          <div class="textoHerramienta">
-            <h3>Klaviyo - Email Marketing - Facebook Ads</h3>
-            <p>
-              Familiaridad con herramientas de email marketing, automatizaciones y
-              comunicación con clientes en entornos ecommerce.
-            </p>
-          </div>
-        </li>
-
-        <li class="herramienta">
-          <div class="logo-Ia">
-            <img src="assets/svg/openai_dark.svg" alt="Logo de GPT" class="logoHabilidad" loading="lazy"
-              decoding="async" />
-            <img src="assets/img/Claude-ai-icon.svg.webp" alt="Logo de Claude AI" class="logoHabilidad" loading="lazy"
-              decoding="async" />
-          </div>
-
-          <div class="textoHerramienta">
-            <h3>ChatGPT - Claude - code review - refactoring - prototipado</h3>
-            <p>
-              Desarrollo asistido por IA
-              Uso de ChatGPT y Claude para acelerar el desarrollo, detectar errores, revisar y refactorizar código,
-              generar documentación y explorar soluciones técnicas.
-            </p>
-          </div>
-        </li>
-      </ul>
-    </section>
-
-    <!-- Proyectos -->
-    <section class="contentLog" id="proyectos" aria-labelledby="proyectos-title">
-      <h2 class="subtitulo" id="proyectos-title">Proyectos</h2>
-      <!-- Proyecto 1 -->
-
+      <!-- KÄRN -->
       <article class="proyecto">
+
+        <a
+          href="https://karnofficialstore.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="enlaceImagenProyecto"
+          aria-label="Ver proyecto KÄRN"
+        >
+          <img
+            src="assets/img/proyectos/karn.webp"
+            alt="Vista previa del ecommerce KÄRN"
+            class="imagenProyecto"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+
         <h3 class="tituloProyecto">
-          <a href="https://quizaprendejshtmlcss.netlify.app/">Quiz Aprende JS HTML CSS</a>
+          <a
+            href="https://karnofficialstore.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            KÄRN
+          </a>
         </h3>
 
         <p class="descripcionProyecto">
-          Quiz interactivo creado para practicar conceptos básicos de HTML, CSS y
-          JavaScript mediante preguntas y respuestas.
-        </p>
-
-        <ul class="tecnologiasProyecto">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>Responsive Design</li>
-        </ul>
-
-        <p class="aprendizajeProyecto">
-          En este proyecto practiqué manipulación del DOM, eventos, lógica básica,
-          estructura de preguntas y actualización dinámica del contenido.
-        </p>
-
-        <div class="botonesProyecto">
-          <a href="https://quizaprendejshtmlcss.netlify.app/" class="botonPrincipal" target="_blank"
-            rel="noopener noreferrer">
-            Ver demo
-          </a>
-          <a href="https://github.com/JcbTc26" class="botonSecundario" target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </div>
-      </article>
-
-      <!-- Proyecto 2 -->
-      <article class="proyecto">
-        <h3 class="tituloProyecto">
-          <a href="https://titanfitnessclubgym.netlify.app/">Titan Fitness Club Gym</a>
-        </h3>
-
-        <p class="descripcionProyecto">
-          Landing page para un gimnasio enfocada en promocionar servicios, horarios,
-          precios y la identidad visual del club con una experiencia moderna y clara.
-        </p>
-
-        <ul class="tecnologiasProyecto">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>Responsive Design</li>
-        </ul>
-
-        <p class="aprendizajeProyecto">
-          En este proyecto reforcé la maquetación de una web comercial, la
-          organización del contenido, la adaptación móvil y la mejora de la
-          experiencia del usuario para captar clientes y presentar un negocio de
-          forma atractiva.
-        </p>
-
-        <div class="botonesProyecto">
-          <a href="https://titanfitnessclubgym.netlify.app/" class="botonPrincipal" target="_blank"
-            rel="noopener noreferrer">
-            Ver web
-          </a>
-          <a href="https://github.com/JcbTc26" class="botonSecundario" target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </div>
-      </article>
-
-      <!-- Proyecto 3 -->
-      <article class="proyecto">
-        <h3 class="tituloProyecto">
-          <a href="https://webcasenovaprojec.netlify.app/">Web Case Nova Project</a>
-        </h3>
-
-        <p class="descripcionProyecto">
-          Página web responsive orientada a presentar una interfaz visual clara, con
-          estructura sencilla y adaptación a distintos dispositivos.
-        </p>
-
-        <ul class="tecnologiasProyecto">
-          <li>HTML</li>
-          <li>CSS</li>
-          <li>JavaScript</li>
-          <li>Responsive Design</li>
-        </ul>
-
-        <p class="aprendizajeProyecto">
-          En este proyecto reforcé el diseño responsive, la organización visual, la
-          estructura de secciones y la publicación de proyectos en Netlify.
-        </p>
-
-        <div class="botonesProyecto">
-          <a href="https://webcasenovaprojec.netlify.app/" class="botonPrincipal" target="_blank"
-            rel="noopener noreferrer">
-            Ver web
-          </a>
-          <a href="https://github.com/JcbTc26" class="botonSecundario" target="_blank" rel="noopener noreferrer">
-            GitHub
-          </a>
-        </div>
-      </article>
-
-      <!-- Proyecto 4 -->
-      <article class="proyecto">
-        <h3 class="tituloProyecto">
-          <a href="https://karnofficialstore.com/">KÄRN</a>
-        </h3>
-
-        <p class="descripcionProyecto">
-          Tienda online desarrollada en Shopify, enfocada en la presentación de
-          productos, estructura visual, navegación y gestión de contenido ecommerce.
+          Ecommerce desarrollado sobre Shopify en el que he trabajado la
+          estructura de navegación, la presentación de producto, la experiencia
+          móvil y la organización del contenido orientada a facilitar el proceso
+          de compra.
         </p>
 
         <ul class="tecnologiasProyecto">
           <li>Shopify</li>
           <li>Ecommerce</li>
-          <li>Diseño web</li>
-          <li>Gestión de contenido</li>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>UX / CRO</li>
         </ul>
 
         <p class="aprendizajeProyecto">
-          En este proyecto trabajé la personalización visual de una tienda online, la
-          organización de productos y la experiencia de navegación del usuario.
+          Proyecto real en el que aplico mejoras de diseño, estructura,
+          usabilidad, contenido y conversión, además de trabajar distintos
+          elementos propios de una tienda online.
         </p>
 
         <div class="botonesProyecto">
-          <a href="https://karnofficialstore.com/" class="botonPrincipal" target="_blank" rel="noopener noreferrer">
+          <a
+            href="https://karnofficialstore.com/"
+            class="botonPrincipal"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
             Ver tienda
           </a>
-          <a href="https://github.com/JcbTc26" class="botonSecundario" target="_blank" rel="noopener noreferrer">
-            GitHub
+        </div>
+
+      </article>
+
+      <!-- TITAN FITNESS -->
+      <article class="proyecto">
+
+        <a
+          href="https://titanfitnessclubgym.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="enlaceImagenProyecto"
+          aria-label="Ver proyecto Titan Fitness Club"
+        >
+          <img
+            src="assets/img/proyectos/titan-fitness.webp"
+            alt="Vista previa de Titan Fitness Club"
+            class="imagenProyecto"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+
+        <h3 class="tituloProyecto">
+          <a
+            href="https://titanfitnessclubgym.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Titan Fitness Club
+          </a>
+        </h3>
+
+        <p class="descripcionProyecto">
+          Landing page para un gimnasio diseñada para presentar servicios,
+          horarios, tarifas y propuesta de valor mediante una interfaz clara,
+          moderna y adaptable.
+        </p>
+
+        <ul class="tecnologiasProyecto">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Responsive Design</li>
+        </ul>
+
+        <p class="aprendizajeProyecto">
+          Desarrollo de una interfaz comercial responsive, con especial atención
+          a la jerarquía visual, la navegación y la adaptación a distintos
+          tamaños de pantalla.
+        </p>
+
+        <div class="botonesProyecto">
+          <a
+            href="https://titanfitnessclubgym.netlify.app/"
+            class="botonPrincipal"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver proyecto
+          </a>
+
+          <a
+            href="https://github.com/JcbTc26"
+            class="botonSecundario"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
           </a>
         </div>
+
+      </article>
+
+      <!-- QUIZ -->
+      <article class="proyecto">
+
+        <a
+          href="https://quizaprendejshtmlcss.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="enlaceImagenProyecto"
+          aria-label="Ver proyecto Quiz de HTML, CSS y JavaScript"
+        >
+          <img
+            src="assets/img/proyectos/quiz.webp"
+            alt="Vista previa del Quiz de HTML, CSS y JavaScript"
+            class="imagenProyecto"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+
+        <h3 class="tituloProyecto">
+          <a
+            href="https://quizaprendejshtmlcss.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Quiz de HTML, CSS y JavaScript
+          </a>
+        </h3>
+
+        <p class="descripcionProyecto">
+          Aplicación web interactiva basada en preguntas y respuestas para
+          practicar conceptos fundamentales de desarrollo frontend.
+        </p>
+
+        <ul class="tecnologiasProyecto">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>DOM</li>
+        </ul>
+
+        <p class="aprendizajeProyecto">
+          Aplicación desarrollada con JavaScript vanilla que gestiona eventos,
+          lógica de preguntas y actualización dinámica del contenido mediante
+          manipulación del DOM.
+        </p>
+
+        <div class="botonesProyecto">
+          <a
+            href="https://quizaprendejshtmlcss.netlify.app/"
+            class="botonPrincipal"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver proyecto
+          </a>
+
+          <a
+            href="https://github.com/JcbTc26"
+            class="botonSecundario"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+        </div>
+
+      </article>
+
+      <!-- NOVA -->
+      <article class="proyecto">
+
+        <a
+          href="https://webcasenovaprojec.netlify.app/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="enlaceImagenProyecto"
+          aria-label="Ver proyecto Nova Project"
+        >
+          <img
+            src="assets/img/proyectos/nova-project.webp"
+            alt="Vista previa de Nova Project"
+            class="imagenProyecto"
+            loading="lazy"
+            decoding="async"
+          />
+        </a>
+
+        <h3 class="tituloProyecto">
+          <a
+            href="https://webcasenovaprojec.netlify.app/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Nova Project
+          </a>
+        </h3>
+
+        <p class="descripcionProyecto">
+          Proyecto web responsive centrado en la creación de una interfaz
+          ordenada, una estructura visual clara y una navegación adaptable.
+        </p>
+
+        <ul class="tecnologiasProyecto">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Responsive Design</li>
+        </ul>
+
+        <p class="aprendizajeProyecto">
+          Desarrollo centrado en maquetación responsive, estructura semántica,
+          organización visual y publicación mediante Netlify.
+        </p>
+
+        <div class="botonesProyecto">
+          <a
+            href="https://webcasenovaprojec.netlify.app/"
+            class="botonPrincipal"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver proyecto
+          </a>
+
+          <a
+            href="https://github.com/JcbTc26"
+            class="botonSecundario"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ver código
+          </a>
+        </div>
+
+      </article>
+
+    </section>
+
+    <!-- TECNOLOGÍAS -->
+    <section
+      class="contentLog"
+      id="tecnologias"
+      aria-labelledby="tecnologias-title"
+    >
+      <h2
+        class="subtitulo"
+        id="tecnologias-title"
+      >
+        Tecnologías
+      </h2>
+
+      <section
+        class="logosPro"
+        aria-label="Tecnologías de desarrollo web"
+      >
+        <ul class="menuLogoSlide">
+
+          <li>
+            <a
+              href="#html"
+              class="enlacesLogos"
+              aria-label="HTML5"
+            >
+              <span class="card1 cardImg1">
+                <img
+                  src="assets/svg/html5.svg"
+                  class="logos logosTec"
+                  alt="HTML5"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#css"
+              class="enlacesLogos"
+              aria-label="CSS3"
+            >
+              <span class="card1 cardImg1">
+                <img
+                  src="assets/svg/css.svg"
+                  class="logos logosTec"
+                  alt="CSS3"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#javascript"
+              class="enlacesLogos"
+              aria-label="JavaScript"
+            >
+              <span class="card1 cardImg1">
+                <img
+                  src="assets/svg/javascript.svg"
+                  class="logos logosTec"
+                  alt="JavaScript"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#angular"
+              class="enlacesLogos"
+              aria-label="Angular"
+            >
+              <span class="card1 cardImg1">
+                <img
+                  src="assets/svg/angular-icon.webp"
+                  class="logos logosTec"
+                  alt="Angular"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#bootstrap"
+              class="enlacesLogos"
+              aria-label="Bootstrap"
+            >
+              <span class="card1 cardImg1">
+                <img
+                  src="assets/svg/bootstrap.svg"
+                  class="logos logosTec"
+                  alt="Bootstrap"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#git"
+              class="enlacesLogos"
+              aria-label="Git y GitHub"
+            >
+              <span class="card1 cardImg1">
+                <img
+                  src="assets/svg/github_dark.svg"
+                  class="logos logosTec"
+                  alt="GitHub"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </span>
+            </a>
+          </li>
+
+        </ul>
+      </section>
+
+      <div id="listaContenedor">
+        <ul class="listaApli">
+
+          <li
+            class="listaT"
+            id="html"
+          >
+            <strong>HTML5:</strong>
+            estructura semántica, formularios, accesibilidad básica y
+            organización del contenido.
+          </li>
+
+          <li
+            class="listaT"
+            id="css"
+          >
+            <strong>CSS3:</strong>
+            diseño responsive, Flexbox, Grid, animaciones y enfoque mobile-first.
+          </li>
+
+          <li
+            class="listaT"
+            id="javascript"
+          >
+            <strong>JavaScript:</strong>
+            DOM, eventos, funciones, arrays, objetos y lógica de interacción
+            en el navegador.
+          </li>
+
+          <li
+            class="listaT"
+            id="angular"
+          >
+            <strong>Angular:</strong>
+            conocimientos básicos de componentes, rutas, estructura de proyecto
+            y fundamentos de aplicaciones SPA.
+          </li>
+
+          <li
+            class="listaT"
+            id="bootstrap"
+          >
+            <strong>Bootstrap:</strong>
+            sistema de rejilla, componentes reutilizables y creación rápida de
+            interfaces adaptables.
+          </li>
+
+          <li
+            class="listaT"
+            id="git"
+          >
+            <strong>Git / GitHub:</strong>
+            control de versiones, gestión de repositorios, seguimiento de
+            cambios y publicación de proyectos.
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- HERRAMIENTAS -->
+    <section
+      class="contentLog"
+      id="herramientas"
+      aria-labelledby="herramientas-title"
+    >
+      <h2
+        class="subtitulo"
+        id="herramientas-title"
+      >
+        Herramientas y competencias complementarias
+      </h2>
+
+      <ul class="listaHerramientas">
+
+        <li class="herramienta">
+          <div class="logo-Ia">
+            <img
+              src="assets/img/Wordpress_Blue_logo.png"
+              alt="WordPress"
+              class="logoHabilidad"
+              loading="lazy"
+              decoding="async"
+            />
+
+            <img
+              src="assets/svg/shopify.png"
+              alt="Shopify"
+              class="logoHabilidad"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+
+          <div class="textoHerramienta">
+            <h3>Shopify y WordPress</h3>
+            <p>
+              Experiencia práctica en personalización de temas y plantillas,
+              gestión de productos y contenidos, estructuración de páginas,
+              maquetación responsive y mejoras visuales orientadas a la
+              experiencia de usuario y la conversión.
+            </p>
+          </div>
+        </li>
+
+        <li class="herramienta">
+          <div class="logo-Ia">
+            <img
+              src="assets/svg/klaviyo.png"
+              alt="Klaviyo"
+              class="logoHabilidad"
+              loading="lazy"
+              decoding="async"
+            />
+
+            <img
+              src="assets/img/FBADS.png"
+              alt="Meta Ads"
+              class="logoHabilidad"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+
+          <div class="textoHerramienta">
+            <h3>Ecommerce y marketing digital</h3>
+            <p>
+              Experiencia con herramientas de email marketing,
+              automatizaciones, comunicación con clientes y gestión de
+              contenidos en entornos ecommerce.
+            </p>
+          </div>
+        </li>
+
+        <li class="herramienta">
+          <div class="logo-Ia">
+            <img
+              src="assets/svg/openai_dark.svg"
+              alt="ChatGPT"
+              class="logoHabilidad"
+              loading="lazy"
+              decoding="async"
+            />
+
+            <img
+              src="assets/img/Claude-ai-icon.svg.webp"
+              alt="Claude"
+              class="logoHabilidad"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+
+          <div class="textoHerramienta">
+            <h3>Desarrollo asistido por IA</h3>
+            <p>
+              Uso de ChatGPT y Claude como apoyo para análisis y depuración de
+              código, revisión técnica, refactoring, documentación,
+              prototipado y exploración de soluciones.
+            </p>
+          </div>
+        </li>
+
+      </ul>
+    </section>
+
+    <!-- FORMACIÓN -->
+    <section
+      class="contentLog"
+      id="formacion"
+      aria-labelledby="formacion-title"
+    >
+      <h2
+        class="subtitulo"
+        id="formacion-title"
+      >
+        Formación
+      </h2>
+
+      <article class="formacionItem">
+        <h3>IFCD0110 - Confección y publicación de páginas web</h3>
+        <p class="textoSeccion">
+          Certificado profesional orientado al desarrollo, creación y
+          publicación de sitios web mediante HTML, CSS, JavaScript y
+          herramientas de edición y publicación.
+        </p>
+      </article>
+
+      <article class="formacionItem">
+        <h3>Prácticas profesionales</h3>
+        <p class="textoSeccion">
+          Experiencia práctica en entornos web y digitales, trabajando con
+          contenidos, herramientas online y tareas relacionadas con la
+          presencia digital de proyectos y negocios.
+        </p>
       </article>
     </section>
 
-    <!-- Formación -->
-    <section class="contentLog" id="formacion" aria-labelledby="formacion-title">
-      <h2 class="subtitulo" id="formacion-title">Formación y aprendizaje</h2>
+    <!-- SOBRE MÍ -->
+    <section
+      class="contentLog"
+      id="sobre-mi"
+      aria-labelledby="sobre-mi-title"
+    >
+      <h2
+        class="subtitulo"
+        id="sobre-mi-title"
+      >
+        Sobre mí
+      </h2>
 
       <p class="textoSeccion">
-        Actualmente continúo formándome en desarrollo frontend, reforzando
-        conocimientos en HTML, CSS, JavaScript, Angular, Bootstrap, Git, GitHub,
-        Shopify y buenas prácticas de desarrollo web.
+        Soy desarrollador frontend junior con formación en desarrollo web y
+        experiencia práctica creando sitios responsive, interfaces digitales
+        y proyectos relacionados con ecommerce.
       </p>
 
       <p class="textoSeccion">
-        Mi objetivo es seguir creando proyectos prácticos que me permitan mejorar mi
-        lógica, mi organización del código y mi capacidad para desarrollar
-        interfaces profesionales.
+        Trabajo principalmente con HTML, CSS y JavaScript, además de Shopify y
+        WordPress. Me interesa especialmente crear interfaces claras,
+        funcionales y fáciles de utilizar, con atención a la experiencia de
+        usuario y al rendimiento en dispositivos móviles.
       </p>
     </section>
 
-    <!-- Objetivo -->
-    <section class="contentLog" id="objetivo" aria-labelledby="objetivo-title">
-      <h2 class="subtitulo" id="objetivo-title">Qué estoy buscando</h2>
+    <!-- OBJETIVO PROFESIONAL -->
+    <section
+      class="contentLog"
+      id="objetivo"
+      aria-labelledby="objetivo-title"
+    >
+      <h2
+        class="subtitulo"
+        id="objetivo-title"
+      >
+        Objetivo profesional
+      </h2>
 
       <p class="textoSeccion">
-        Busco una oportunidad como desarrollador frontend junior, prácticas o
-        colaboración en proyectos web donde pueda aprender dentro de un equipo,
-        aportar constancia y seguir desarrollando mis habilidades técnicas.
+        Busco incorporarme como desarrollador frontend junior, desarrollador
+        web o en un perfil técnico relacionado con ecommerce, donde pueda
+        aportar mis conocimientos actuales y seguir evolucionando dentro de
+        un equipo profesional.
       </p>
     </section>
 
-    <!-- Contacto -->
-    <section class="contentLog" id="contacto" aria-labelledby="contacto-title">
-      <h2 class="subtitulo" id="contacto-title">Contacto</h2>
+    <!-- CONTACTO -->
+    <section
+      class="contentLog"
+      id="contacto"
+      aria-labelledby="contacto-title"
+    >
+      <h2
+        class="subtitulo"
+        id="contacto-title"
+      >
+        Contacto
+      </h2>
 
       <p class="textoSeccion">
-        Estoy disponible para oportunidades como desarrollador frontend junior,
-        prácticas o proyectos donde pueda seguir creciendo profesionalmente.
+        Estoy disponible para nuevas oportunidades profesionales en desarrollo
+        frontend, desarrollo web y ecommerce.
       </p>
 
       <ul class="listaContacto">
         <li>
           <strong>Email:</strong>
-          <a href="mailto:josecarlosnba2012@gmail.com" class="contacto">
+          <a
+            href="mailto:josecarlosnba2012@gmail.com"
+            class="contacto"
+          >
             josecarlosnba2012@gmail.com
           </a>
         </li>
 
         <li>
           <strong>LinkedIn:</strong>
-          <a href="https://www.linkedin.com/in/jos%C3%A9-carlos-sosa-medina/" target="_blank" rel="noopener noreferrer"
-            class="contacto">
-            Ver LinkedIn
+          <a
+            href="https://www.linkedin.com/in/jos%C3%A9-carlos-sosa-medina/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contacto"
+          >
+            Ver perfil
           </a>
         </li>
 
         <li>
           <strong>GitHub:</strong>
-          <a href="https://github.com/JcbTc26" target="_blank" rel="noopener noreferrer" class="contacto">
-            Ver GitHub
+          <a
+            href="https://github.com/JcbTc26"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="contacto"
+          >
+            Ver proyectos
           </a>
         </li>
 
         <li>
           <strong>Ubicación:</strong>
-          España
+          Madrid, España
         </li>
       </ul>
     </section>
+
   </main>
 
   <hr class="separador" />
 
-  <!-- Pie de página -->
+  <!-- FOOTER -->
   <footer id="pie">
-    <p class="lista">Diseñado y desarrollado por José Carlos Sosa Medina. © 2026.</p>
 
-    <ul id="marcoLogosRedes" aria-label="Redes sociales">
+    <p class="lista">
+      Diseñado y desarrollado por José Carlos Sosa Medina · © 2026
+    </p>
+
+    <ul
+      id="marcoLogosRedes"
+      aria-label="Enlaces profesionales"
+    >
       <li>
-        <a href="https://www.linkedin.com/in/jos%C3%A9-carlos-sosa-medina/" target="_blank" rel="noopener noreferrer"
-          aria-label="LinkedIn" class="linksContacto">
-          <img src="assets/img/linkedin (1).png" alt="Logo de LinkedIn" class="logoSocial" loading="lazy"
-            decoding="async" />
+        <a
+          href="https://www.linkedin.com/in/jos%C3%A9-carlos-sosa-medina/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Perfil de LinkedIn"
+          class="linksContacto"
+        >
+          <img
+            src="assets/img/linkedin (1).png"
+            alt=""
+            class="logoSocial"
+            loading="lazy"
+            decoding="async"
+          />
         </a>
       </li>
 
       <li>
-        <a href="https://github.com/JcbTc26" target="_blank" rel="noopener noreferrer" aria-label="GitHub"
-          class="linksContacto">
-          <img src="assets/svg/github_dark.svg" alt="Logo de GitHub" class="logoSocial" loading="lazy"
-            decoding="async" />
+        <a
+          href="https://github.com/JcbTc26"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Perfil de GitHub"
+          class="linksContacto"
+        >
+          <img
+            src="assets/svg/github_dark.svg"
+            alt=""
+            class="logoSocial"
+            loading="lazy"
+            decoding="async"
+          />
         </a>
       </li>
 
       <li>
-        <a href="mailto:josecarlosnba2012@gmail.com" aria-label="Enviar email" class="linksContacto">
-          <img src="assets/img/gmail.png" alt="Icono de contacto email" class="logoSocial" loading="lazy"
-            decoding="async" />
-        </a>
-      </li>
-
-      <li>
-        <a href="https://wa.me/34626747642" aria-label="Enviar whatsapp" class="linksContacto">
-          <img src="assets/img/socialw.png" alt="Icono de contacto whatsapp" class="logoSocial" loading="lazy"
-            decoding="async" />
+        <a
+          href="mailto:josecarlosnba2012@gmail.com"
+          aria-label="Enviar correo electrónico"
+          class="linksContacto"
+        >
+          <img
+            src="assets/img/gmail.png"
+            alt=""
+            class="logoSocial"
+            loading="lazy"
+            decoding="async"
+          />
         </a>
       </li>
     </ul>
+
   </footer>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
     integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-    crossorigin="anonymous"></script>
+    crossorigin="anonymous"
+  ></script>
+
 </body>
 
 </html>
