@@ -1,18 +1,31 @@
-# Mi Portfolio
+# Portafolio profesional | José Carlos Sosa Medina
 
-Bienvenido a mi portfolio.
+Portafolio personal de desarrollo web, Android y tecnologías aplicadas al ecommerce. Reúne mis proyectos propios, experiencia profesional y metodología de desarrollo asistido por IA.
 
-Este proyecto reúne algunos de los trabajos que voy realizando durante mi aprendizaje y práctica del desarrollo web. Mi objetivo es seguir mejorando tanto el diseño como la organización del código con cada nuevo proyecto.
+## 🌐 Web en producción
 
-## Tecnologías
+[Ver portafolio](https://jcsosamedinadev.netlify.app/)
 
-* HTML5
-* CSS3
+## Proyectos destacados
 
-## Contenido
+- **Temvi:** aplicación Android de organización personal, en beta cerrada.
+- **Gem Race Arena:** juego Android de puzles y estrategia, en beta cerrada.
+- **KÄRN:** ecommerce real desarrollado sobre Shopify.
+- **Proyectos web:** Quiz HTML/CSS/JavaScript, Titan Fitness Club y Nova Project.
 
-En este portfolio encontrarás diferentes proyectos desarrollados por mí, cada uno con su propio enfoque y diseño.
+## Tecnologías del portafolio
 
-## Objetivo
+- HTML5 semántico y CSS3.
+- Diseño responsive y accesibilidad.
+- Git y GitHub.
+- Despliegue en Netlify.
 
-Utilizar este repositorio como un espacio donde mostrar mi evolución como desarrollador y seguir incorporando nuevos trabajos con el paso del tiempo.
+## Cómo utilizarlo
+
+Clona el repositorio y abre `index.html` en tu navegador.
+
+## Autor
+
+José Carlos Sosa Medina
+
+[LinkedIn](https://www.linkedin.com/in/josecarlos-sosa/) | [GitHub](https://github.com/JcbTc26)
