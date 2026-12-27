@@ -3,109 +3,232 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Portfolio de José Carlos Sosa Medina: desarrollo web frontend, ecommerce y Shopify con HTML5, CSS3 y JavaScript.">
+  <title>José Carlos Sosa Medina | Desarrollador web y Android</title>
+  <meta name="description" content="Portfolio de José Carlos Sosa Medina, desarrollador web y Android en Madrid con desarrollo asistido por IA: apps en beta cerrada, proyectos web y ecommerce con Shopify.">
   <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#070b17">
+  <meta name="theme-color" content="#0a1628">
   <link rel="canonical" href="https://jcsosamedinadev.netlify.app/">
-  <meta property="og:title" content="José Carlos Sosa Medina | Desarrollo web y ecommerce">
-  <meta property="og:description" content="Portfolio de desarrollo web frontend, ecommerce y Shopify.">
-  <meta property="og:url" content="https://jcsosamedinadev.netlify.app/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
-  <title>José Carlos Sosa Medina | Desarrollador Web, Frontend &amp; Ecommerce</title>
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
-  <link rel="stylesheet" href="css/style.css">
+  <meta property="og:site_name" content="José Carlos Sosa Medina">
+  <meta property="og:title" content="José Carlos Sosa Medina | Desarrollador web y Android">
+  <meta property="og:description" content="Desarrollador web y Android | Desarrollo asistido por IA. Apps, proyectos web y ecommerce.">
+  <meta property="og:url" content="https://jcsosamedinadev.netlify.app/">
+  <meta property="og:image" content="https://jcsosamedinadev.netlify.app/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="José Carlos Sosa Medina, desarrollador web y Android con desarrollo asistido por IA">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/svg/developer-ia-favicon.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "José Carlos Sosa Medina",
+    "jobTitle": "Desarrollador web y Android",
+    "url": "https://jcsosamedinadev.netlify.app/",
+    "image": "https://jcsosamedinadev.netlify.app/assets/img/foto-perfil.webp",
+    "email": "mailto:josec.devop@gmail.com",
+    "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
+    "sameAs": ["https://www.linkedin.com/in/josecarlos-sosa/", "https://github.com/JcbTc26"]
+  }
+  </script>
 </head>
 <body>
-  <!-- ** Enlace de salto para mejorar la navegación con teclado ** -->
-  <a href="#contenido" class="visually-hidden-focusable">Ir al contenido principal</a>
+  <a href="#contenido" class="saltar">Ir al contenido principal</a>
 
-  <!-- ** Cabecera y presentación principal ** -->
-  <header id="cabecera"><div class="bloqueTitulos">
-    <div class="contenedorFoto"><p class="etiquetaPerfil">Desarrollador Web · Frontend &amp; Ecommerce</p><img src="assets/img/FOTO.png" alt="José Carlos Sosa Medina" class="foto" width="220" height="220" loading="eager" decoding="async"></div>
-    <h1 class="tituloPorfolio">José Carlos Sosa Medina</h1><div class="separadorNombre" aria-hidden="true"></div>
-    <p class="info">Soy José Carlos Sosa Medina. Me he formado en desarrollo web y trabajo con HTML, CSS y JavaScript para crear páginas adaptadas a distintos dispositivos. También gestiono una tienda online en Shopify, donde aplico conocimientos de diseño web, comercio electrónico y experiencia de usuario.</p>
-    <nav class="accionesPerfil" aria-label="Enlaces principales"><a href="#proyectos" class="botones perfil">Ver proyectos</a><a href="assets/cv/JOSÉ CARLOS SOSA MEDINA CV.pdf" class="botones perfil" target="_blank" rel="noopener noreferrer">Ver CV</a><a href="#contacto" class="botones perfil">Contactar</a></nav>
-  </div></header>
-  <hr class="separador">
+  <header class="barra">
+    <div class="ancho barraInterior">
+      <a class="marca" href="#inicio">JC<span>.</span>Sosa<span class="oculto"> · Inicio</span></a>
+      <nav aria-label="Secciones">
+        <ul>
+          <li><a href="#apps">Apps</a></li>
+          <li><a href="#proyectos">Web</a></li>
+          <li><a href="#metodo">Método</a></li>
+          <li><a href="#experiencia">Experiencia</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-  <!-- ** Contenido principal del portfolio ** -->
   <main id="contenido">
 
-    <!-- ** Proyectos seleccionados y demostraciones en vivo ** -->
-    <section class="contentLog" id="proyectos" aria-labelledby="proyectos-title"><h2 class="subtitulo" id="proyectos-title">Proyectos seleccionados</h2><div class="proyectosGrid">
-      <article class="proyecto"><a href="https://karnofficialstore.com/" target="_blank" rel="noopener noreferrer" class="enlaceImagenProyecto" aria-label="Visitar KÄRN Official Store"><img src="assets/img/proyectos/karn.webp" alt="Vista previa de KÄRN Official Store" class="imagenProyecto" loading="lazy" decoding="async"></a><h3 class="tituloProyecto"><a href="https://karnofficialstore.com/" target="_blank" rel="noopener noreferrer">KÄRN Official Store</a></h3><p class="descripcionProyecto">Trabajo real sobre una tienda Shopify: administración de productos y pedidos, personalización HTML/CSS, organización del contenido, atención al cliente y análisis de ventas.</p><ul class="tecnologiasProyecto"><li>Shopify</li><li>HTML</li><li>CSS</li><li>Ecommerce</li></ul><div class="botonesProyecto"><a href="https://karnofficialstore.com/" class="botonPrincipal" target="_blank" rel="noopener noreferrer">Ver tienda</a></div></article>
-      <article class="proyecto"><a href="https://titanfitnessclubgym.netlify.app/" target="_blank" rel="noopener noreferrer" class="enlaceImagenProyecto" aria-label="Visitar Titan Fitness Club"><img src="assets/img/proyectos/titan-fitness.webp" alt="Vista previa de Titan Fitness Club" class="imagenProyecto" loading="lazy" decoding="async"></a><h3 class="tituloProyecto"><a href="https://titanfitnessclubgym.netlify.app/" target="_blank" rel="noopener noreferrer">Titan Fitness Club</a></h3><p class="descripcionProyecto">Landing page responsive para presentar servicios, horarios y tarifas de un gimnasio mediante una estructura comercial clara y adaptable.</p><ul class="tecnologiasProyecto"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive design</li></ul><div class="botonesProyecto"><a href="https://titanfitnessclubgym.netlify.app/" class="botonPrincipal" target="_blank" rel="noopener noreferrer">Ver proyecto</a></div></article>
-      <article class="proyecto"><a href="https://quizaprendejshtmlcss.netlify.app/" target="_blank" rel="noopener noreferrer" class="enlaceImagenProyecto" aria-label="Visitar Quiz de HTML, CSS y JavaScript"><img src="assets/img/proyectos/quiz.webp" alt="Vista previa del Quiz de HTML, CSS y JavaScript" class="imagenProyecto" loading="lazy" decoding="async"></a><h3 class="tituloProyecto"><a href="https://quizaprendejshtmlcss.netlify.app/" target="_blank" rel="noopener noreferrer">Quiz de HTML, CSS y JavaScript</a></h3><p class="descripcionProyecto">Aplicación interactiva que utiliza JavaScript vanilla para gestionar preguntas, eventos y actualización dinámica de la interfaz mediante el DOM.</p><ul class="tecnologiasProyecto"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>DOM</li></ul><div class="botonesProyecto"><a href="https://quizaprendejshtmlcss.netlify.app/" class="botonPrincipal" target="_blank" rel="noopener noreferrer">Ver proyecto</a></div></article>
-      <article class="proyecto"><a href="https://webcasenovaprojec.netlify.app/" target="_blank" rel="noopener noreferrer" class="enlaceImagenProyecto" aria-label="Visitar Nova Project"><img src="assets/img/proyectos/nova-project.webp" alt="Vista previa de Nova Project" class="imagenProyecto" loading="lazy" decoding="async"></a><h3 class="tituloProyecto"><a href="https://webcasenovaprojec.netlify.app/" target="_blank" rel="noopener noreferrer">Nova Project</a></h3><p class="descripcionProyecto">Proyecto web responsive centrado en una interfaz ordenada, estructura semántica y navegación adaptable a distintos tamaños de pantalla.</p><ul class="tecnologiasProyecto"><li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>Responsive design</li></ul><div class="botonesProyecto"><a href="https://webcasenovaprojec.netlify.app/" class="botonPrincipal" target="_blank" rel="noopener noreferrer">Ver proyecto</a></div></article>
-    </div></section>
-    <!-- ** Tecnologías principales de desarrollo web ** -->
-    <section class="contentLog" id="tecnologias" aria-labelledby="tecnologias-title">
-      <h2 class="subtitulo" id="tecnologias-title">Tecnologías</h2>
-      <section class="logosPro" aria-label="Tecnologías de desarrollo web">
-        <ul class="menuLogoSlide">
-          <li><a href="#html" class="enlacesLogos" aria-label="HTML5"><span class="card1 cardImg1"><img src="assets/svg/html5.svg" class="logos logosTec" alt="HTML5" loading="lazy"></span></a></li>
-          <li><a href="#css" class="enlacesLogos" aria-label="CSS3"><span class="card1 cardImg1"><img src="assets/svg/css.svg" class="logos logosTec" alt="CSS3" loading="lazy"></span></a></li>
-          <li><a href="#javascript" class="enlacesLogos" aria-label="JavaScript"><span class="card1 cardImg1"><img src="assets/svg/javascript.svg" class="logos logosTec" alt="JavaScript" loading="lazy"></span></a></li>
-          <li><a href="#angular" class="enlacesLogos" aria-label="Angular"><span class="card1 cardImg1"><img src="assets/svg/angular-icon.webp" class="logos logosTec" alt="Angular" loading="lazy"></span></a></li>
-          <li><a href="#bootstrap" class="enlacesLogos" aria-label="Bootstrap"><span class="card1 cardImg1"><img src="assets/svg/bootstrap.svg" class="logos logosTec" alt="Bootstrap" loading="lazy"></span></a></li>
-          <li><a href="#git" class="enlacesLogos" aria-label="Git y GitHub"><span class="card1 cardImg1"><img src="assets/svg/github_dark.svg" class="logos logosTec" alt="GitHub" loading="lazy"></span></a></li>
-        </ul>
-      </section>
-      <div id="listaContenedor"><ul class="listaApli">
-        <li class="listaT" id="html"><strong>HTML5:</strong> estructura semántica, formularios, accesibilidad básica y organización del contenido.</li>
-        <li class="listaT" id="css"><strong>CSS3:</strong> Flexbox, Grid, mobile-first, diseño responsive y animaciones con moderación.</li>
-        <li class="listaT" id="javascript"><strong>JavaScript:</strong> DOM, eventos, funciones, arrays, objetos y lógica de interacción en el navegador.</li>
-        <li class="listaT" id="angular"><strong>Angular:</strong> conocimientos básicos de componentes, rutas y estructura de una aplicación SPA; actualmente en aprendizaje.</li>
-        <li class="listaT" id="bootstrap"><strong>Bootstrap:</strong> sistema de rejilla y componentes reutilizables para interfaces adaptables.</li>
-        <li class="listaT" id="git"><strong>Git / GitHub:</strong> control de versiones, gestión de repositorios y publicación de proyectos.</li>
-      </ul></div>
-    </section>
-    <!-- ** Herramientas, ecommerce y competencias complementarias ** -->
-    <section class="contentLog" id="herramientas" aria-labelledby="herramientas-title">
-      <h2 class="subtitulo" id="herramientas-title">Herramientas y competencias complementarias</h2>
-      <ul class="listaHerramientas">
-        <li class="herramienta"><div class="logo-Ia"><img src="assets/img/Wordpress_Blue_logo.png" alt="WordPress" class="logoHabilidad" loading="lazy"><img src="assets/svg/shopify.png" alt="Shopify" class="logoHabilidad" loading="lazy"></div><div class="textoHerramienta"><h3>Shopify y WordPress</h3><p>Personalización de temas y plantillas, gestión de productos y contenidos, maquetación responsive y mejoras visuales orientadas a la experiencia de usuario.</p></div></li>
-        <li class="herramienta"><div class="logo-Ia"><img src="assets/svg/klaviyo.png" alt="Klaviyo" class="logoHabilidad" loading="lazy"><img src="assets/img/FBADS.png" alt="Meta Ads" class="logoHabilidad" loading="lazy"></div><div class="textoHerramienta"><h3>Ecommerce y marketing digital</h3><p>Trabajo con contenidos de tienda, comunicación con clientes, email marketing y apoyo a acciones de publicidad digital.</p></div></li>
-        <li class="herramienta"><div class="logo-Ia"><img src="assets/svg/openai_dark.svg" alt="ChatGPT" class="logoHabilidad" loading="lazy"><img src="assets/img/Claude-ai-icon.svg.webp" alt="Claude" class="logoHabilidad" loading="lazy"></div><div class="textoHerramienta"><h3>Herramientas de apoyo</h3><p>Uso de asistentes de IA para revisar código, documentar, explorar soluciones y contrastar alternativas técnicas.</p></div></li>
-      </ul>
-      <p class="textoSeccion"><strong>Redes:</strong> fundamentos TCP/IP y LAN, con formación IFCM021PO de 200 horas en redes Cisco.</p>
-    </section>
-    <!-- ** Experiencia profesional ** -->
-    <section class="contentLog" id="experiencia" aria-labelledby="experiencia-title">
-      <h2 class="subtitulo" id="experiencia-title">Experiencia profesional</h2>
-      <div class="listaExperiencia">
-        <article class="formacionItem"><h3>Responsable de Comercio Electrónico · KÄRN Official Store</h3><p class="textoSeccion">Administro la tienda en Shopify y participo en su personalización HTML/CSS. También gestiono productos y pedidos, atiendo consultas de clientes, apoyo el marketing digital y reviso la evolución de las ventas.</p></article>
-        <article class="formacionItem"><h3>Prácticas profesionales · 140 horas</h3><p class="textoSeccion">Realicé 140 horas de prácticas relacionadas con la gestión de contenidos web y el apoyo a tareas de marketing digital.</p></article>
-        <article class="formacionItem"><h3>Experiencia en reprografía</h3><p class="textoSeccion">Atención al cliente, impresión digital, manejo de equipos informáticos, digitalización de documentos y gestión de pedidos.</p></article>
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="ancho heroInterior">
+        <div class="heroTexto">
+          <p class="heroNombre">José Carlos Sosa Medina · Madrid</p>
+          <h1 id="hero-title">Desarrollador web y Android <span>| Desarrollo asistido por IA</span></h1>
+          <p class="entradilla">Construyo aplicaciones Android y sitios web, y gestiono una tienda Shopify en producción. Uso la IA para avanzar más rápido y reviso y pruebo lo que entrego.</p>
+          <div class="acciones">
+            <a class="boton botonPrincipal" href="#apps">Ver apps</a>
+            <a class="boton" href="assets/cv/JOS%C3%89%20CARLOS%20SOSA%20MEDINA%20CV.pdf" target="_blank" rel="noopener">Ver CV (PDF)<span class="oculto">, se abre en una pestaña nueva</span></a>
+            <a class="boton" href="#contacto">Contactar</a>
+          </div>
+        </div>
+        <img class="heroFoto" src="assets/img/foto-perfil.webp" alt="Retrato de José Carlos Sosa Medina en su puesto de trabajo" width="560" height="560" fetchpriority="high">
       </div>
     </section>
 
-    <!-- ** Habilidades organizadas por áreas de trabajo ** -->
-    <section class="contentLog" id="habilidades" aria-labelledby="habilidades-title"><h2 class="subtitulo" id="habilidades-title">Habilidades</h2><div class="habilidadesGrid"><article class="formacionItem"><h3>Desarrollo web</h3><p class="textoSeccion">HTML5, CSS3, JavaScript, Bootstrap y diseño responsive.</p></article><article class="formacionItem"><h3>Control de versiones</h3><p class="textoSeccion">Git y GitHub para seguimiento y publicación de proyectos.</p></article><article class="formacionItem"><h3>Ecommerce y CMS</h3><p class="textoSeccion">Shopify y WordPress, con experiencia práctica en contenidos, productos y personalización.</p></article><article class="formacionItem"><h3>IT y redes</h3><p class="textoSeccion">Fundamentos TCP/IP y LAN; formación en redes Cisco. Angular: nivel básico, en aprendizaje.</p></article><article class="formacionItem"><h3>Herramientas digitales</h3><p class="textoSeccion">Marketing digital, Klaviyo, Meta Ads y herramientas de apoyo al desarrollo.</p></article></div></section>
-    <!-- ** Formación académica y cursos relevantes ** -->
-    <section class="contentLog" id="formacion" aria-labelledby="formacion-title">
-      <h2 class="subtitulo" id="formacion-title">Formación</h2>
-      <article class="formacionItem"><h3>IFCD0110 · Confección y publicación de páginas web</h3><p class="textoSeccion">Formación orientada a la creación y publicación de sitios web con HTML, CSS, JavaScript y herramientas de edición.</p></article>
-      <article class="formacionItem"><h3>IFCM021PO · Redes Cisco CCNA · 200 horas</h3><p class="textoSeccion">Formación en fundamentos de redes Cisco; no corresponde a una certificación oficial del proveedor.</p></article>
-      <article class="formacionItem"><h3>Formación comercial</h3><p class="textoSeccion">Formación relevante en atención al cliente, comercio electrónico y herramientas digitales.</p></article>
+    <section class="seccion" id="apps" aria-labelledby="apps-title">
+      <div class="ancho">
+        <h2 id="apps-title">Aplicaciones Android</h2>
+        <p class="intro">Dos productos propios en beta cerrada. Todavía no hay descarga pública.</p>
+
+        <article class="app app--temvi" aria-labelledby="temvi-title">
+          <div class="appTexto">
+            <p class="estado">Beta cerrada</p>
+            <h3 id="temvi-title">Temvi</h3>
+            <p>Organización personal y del hogar: notas, agenda, recordatorios y lista de la compra, con los datos guardados en el propio móvil.</p>
+            <ul class="etiquetas" aria-label="Tecnologías de Temvi"><li>React Native</li><li>Expo</li><li>TypeScript</li><li>SQLite + SQLCipher</li><li>Jest</li></ul>
+            <a class="boton botonPrincipal" href="proyectos/temvi.html">Ficha de Temvi</a>
+          </div>
+          <div class="moviles">
+            <img src="assets/img/apps/temvi/hoy.webp" alt="Temvi: pantalla Hoy con los recordatorios del día" width="540" height="960" loading="lazy" decoding="async">
+            <img src="assets/img/apps/temvi/agenda.webp" alt="Temvi: agenda semanal" width="540" height="960" loading="lazy" decoding="async">
+            <img src="assets/img/apps/temvi/compra.webp" alt="Temvi: lista de la compra por categorías" width="540" height="960" loading="lazy" decoding="async">
+          </div>
+        </article>
+
+        <article class="app app--gem" aria-labelledby="gem-title">
+          <div class="appTexto">
+            <p class="estado">Beta cerrada</p>
+            <h3 id="gem-title">Gem Race Arena</h3>
+            <p>Juego de puzles de combinar gemas con estrategia, modo aventura, duelos contra la IA y salas multijugador online.</p>
+            <ul class="etiquetas" aria-label="Tecnologías de Gem Race Arena"><li>TypeScript</li><li>Phaser</li><li>Capacitor</li><li>Vite</li><li>Socket.IO</li></ul>
+            <a class="boton botonPrincipal" href="proyectos/gem-race-arena.html">Ficha de Gem Race Arena</a>
+          </div>
+          <div class="moviles">
+            <img src="assets/img/apps/gem-race-arena/inicio.webp" alt="Gem Race Arena: pantalla de inicio" width="540" height="960" loading="lazy" decoding="async">
+            <img src="assets/img/apps/gem-race-arena/aventura.webp" alt="Gem Race Arena: tablero de un nivel con jefe" width="540" height="960" loading="lazy" decoding="async">
+            <img src="assets/img/apps/gem-race-arena/sala-online.webp" alt="Gem Race Arena: sala de duelo online" width="540" height="960" loading="lazy" decoding="async">
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- ** Breve perfil personal y profesional ** -->
-    <section class="contentLog" id="sobre-mi" aria-labelledby="sobre-mi-title"><h2 class="subtitulo" id="sobre-mi-title">Perfil profesional</h2><p class="textoSeccion">Desarrollador web orientado a frontend y ecommerce, con base en HTML5, CSS3 y JavaScript y experiencia práctica en Shopify. Me interesa aportar en equipos donde pueda crear interfaces claras, accesibles y adaptables, mientras sigo consolidando mis conocimientos técnicos.</p></section>
-    <!-- ** Datos de contacto profesional ** -->
-    <section class="contentLog" id="contacto" aria-labelledby="contacto-title">
-      <h2 class="subtitulo" id="contacto-title">Contacto</h2>
-      <p class="textoSeccion">Disponible para oportunidades en desarrollo frontend, desarrollo web y ecommerce.</p>
-      <ul class="listaContacto"><li><strong>Email:</strong> <a href="mailto:josecarlosnba2012@gmail.com" class="contacto">josecarlosnba2012@gmail.com</a></li><li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/jos%C3%A9-carlos-sosa-medina/" target="_blank" rel="noopener noreferrer" class="contacto">Ver perfil</a></li><li><strong>GitHub:</strong> <a href="https://github.com/JcbTc26" target="_blank" rel="noopener noreferrer" class="contacto">Ver perfil</a></li><li><strong>Ubicación:</strong> Madrid, España</li></ul>
+    <section class="seccion" id="proyectos" aria-labelledby="proyectos-title">
+      <div class="ancho">
+        <h2 id="proyectos-title">Proyectos web</h2>
+
+        <article class="caso" aria-labelledby="karn-title">
+          <img src="assets/img/proyectos/karn.webp" alt="Portada de la tienda online KÄRN Official Store" width="1280" height="720" loading="lazy" decoding="async">
+          <div class="casoTexto">
+            <p class="estado">Caso real · Ecommerce en producción</p>
+            <h3 id="karn-title">KÄRN Official Store</h3>
+            <p>Tienda online sobre Shopify de la que soy responsable desde agosto de 2025.</p>
+            <ul class="puntos">
+              <li>Personalización de la tienda con HTML y CSS.</li>
+              <li>Productos, inventario, pedidos, envíos y devoluciones.</li>
+              <li>Campañas digitales, email marketing y redes sociales.</li>
+              <li>Atención al cliente y análisis de ventas.</li>
+            </ul>
+            <ul class="etiquetas" aria-label="Tecnologías de KÄRN"><li>Shopify</li><li>HTML</li><li>CSS</li></ul>
+            <a class="boton botonPrincipal" href="https://karnofficialstore.com/" target="_blank" rel="noopener">Visitar la tienda ↗<span class="oculto">, se abre en una pestaña nueva</span></a>
+          </div>
+        </article>
+
+        <ul class="rejilla rejilla--3">
+          <li class="tarjeta proyecto">
+            <img src="assets/img/proyectos/quiz.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <p class="estado estado--formativo">Proyecto formativo</p>
+            <h3>Quiz de HTML, CSS y JavaScript</h3>
+            <p>Preguntas, eventos y actualización de la interfaz mediante el DOM con JavaScript sin librerías.</p>
+            <ul class="etiquetas" aria-label="Tecnologías"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <a class="enlace" href="https://quizaprendejshtmlcss.netlify.app/" target="_blank" rel="noopener">Ver el quiz ↗<span class="oculto">, se abre en una pestaña nueva</span></a>
+          </li>
+          <li class="tarjeta proyecto">
+            <img src="assets/img/proyectos/titan-fitness.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <p class="estado estado--formativo">Proyecto formativo</p>
+            <h3>Titan Fitness Club</h3>
+            <p>Página de un gimnasio con servicios, horarios y tarifas, adaptada a móvil y escritorio.</p>
+            <ul class="etiquetas" aria-label="Tecnologías"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <a class="enlace" href="https://titanfitnessclubgym.netlify.app/" target="_blank" rel="noopener">Ver Titan Fitness ↗<span class="oculto">, se abre en una pestaña nueva</span></a>
+          </li>
+          <li class="tarjeta proyecto">
+            <img src="assets/img/proyectos/nova-project.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+            <p class="estado estado--formativo">Proyecto formativo</p>
+            <h3>Nova Project</h3>
+            <p>Web responsive con estructura semántica, interfaz ordenada y navegación adaptable.</p>
+            <ul class="etiquetas" aria-label="Tecnologías"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul>
+            <a class="enlace" href="https://webcasenovaprojec.netlify.app/" target="_blank" rel="noopener">Ver Nova ↗<span class="oculto">, se abre en una pestaña nueva</span></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion" id="metodo" aria-labelledby="metodo-title">
+      <div class="ancho">
+        <h2 id="metodo-title">Desarrollo asistido por IA</h2>
+        <p class="intro">Trabajo con Codex y Claude como apoyo. Las decisiones, la revisión y el resultado son responsabilidad mía.</p>
+        <ol class="pasos">
+          <li><h3>Definir</h3><p>Acoto el objetivo, las restricciones y cómo sabré que está terminado.</p></li>
+          <li><h3>Implementar</h3><p>Pido cambios pequeños a Codex o Claude, con el contexto del proyecto.</p></li>
+          <li><h3>Revisar</h3><p>Leo las diferencias en Git y corrijo o descarto lo que no encaja.</p></li>
+          <li><h3>Probar</h3><p>Ejecuto pruebas automáticas y compruebo el resultado en navegador o dispositivo.</p></li>
+          <li><h3>Registrar</h3><p>Guardo cada avance en commits con un propósito claro.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="seccion" id="herramientas" aria-labelledby="herramientas-title">
+      <div class="ancho">
+        <h2 id="herramientas-title">Herramientas y tecnologías</h2>
+        <ul class="rejilla rejilla--3">
+          <li class="tarjeta"><h3>Web</h3><p>HTML5, CSS3 (Flexbox y Grid), JavaScript, Bootstrap y diseño responsive. Angular a nivel básico, en aprendizaje.</p></li>
+          <li class="tarjeta"><h3>Apps y juegos</h3><p>TypeScript, React Native con Expo, Capacitor, Phaser y SQLite, aplicados en Temvi y Gem Race Arena.</p></li>
+          <li class="tarjeta"><h3>Flujo de trabajo</h3><p>Git, GitHub, Codex, Claude, revisión de cambios y pruebas.</p></li>
+          <li class="tarjeta"><h3>Ecommerce y CMS</h3><p>Shopify, WordPress y PrestaShop: temas, contenidos y productos.</p></li>
+          <li class="tarjeta"><h3>Marketing digital</h3><p>Klaviyo, Meta Ads, email marketing, redes sociales y Adobe Photoshop.</p></li>
+          <li class="tarjeta"><h3>IT y redes</h3><p>Fundamentos de TCP/IP y LAN, hardware básico y equipos de impresión digital.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion" id="experiencia" aria-labelledby="experiencia-title">
+      <div class="ancho dosColumnas">
+        <div>
+          <h2 id="experiencia-title">Experiencia</h2>
+          <ol class="linea">
+            <li><p class="fecha">Agosto 2025 – actualidad</p><h3>Responsable de comercio electrónico</h3><p>KÄRN Official Store. Tienda Shopify, pedidos, marketing digital y atención al cliente.</p></li>
+            <li><p class="fecha">Septiembre – octubre 2026 · 140 horas</p><h3>Prácticas de desarrollo web</h3><p>Iberoamerican Internet Business. Gestión de contenidos, mantenimiento y revisión de páginas web y apoyo al marketing digital.</p></li>
+            <li><p class="fecha">2006 – 2025</p><h3>Técnico de reprografía</h3><p>Xeroplotter S.L. Atención al cliente, impresión digital, digitalización y gestión de pedidos.</p></li>
+          </ol>
+        </div>
+        <div id="formacion">
+          <h2>Formación</h2>
+          <ol class="linea">
+            <li><p class="fecha">2026</p><h3>IFCD0110 · Confección y publicación de páginas web</h3><p>Certificado de profesionalidad. CoreNetworks.</p></li>
+            <li><p class="fecha">2025 – 2026</p><h3>COMT0411 · Formación comercial</h3><p>Certificado de profesionalidad. Aspasia.</p></li>
+            <li><p class="fecha">2020</p><h3>IFCM021PO · Redes Cisco CCNA · 200 horas</h3><p>Curso de formación; no equivale a la certificación oficial de Cisco.</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" id="sobre-mi" aria-labelledby="sobre-mi-title">
+      <div class="ancho">
+        <h2 id="sobre-mi-title">Perfil profesional</h2>
+        <p class="intro">Vengo de casi veinte años de trabajo técnico y de cara al cliente en reprografía. Hoy me centro en el desarrollo web y Android, con experiencia práctica en ecommerce. Me interesa aportar en equipos donde pueda crear productos claros y accesibles mientras sigo aprendiendo.</p>
+      </div>
+    </section>
+
+    <section class="seccion contacto" id="contacto" aria-labelledby="contacto-title">
+      <div class="ancho">
+        <h2 id="contacto-title">Contacto</h2>
+        <p class="intro">Disponible para oportunidades de desarrollo web, Android y ecommerce. Madrid, España.</p>
+        <ul class="acciones">
+          <li><a class="boton botonPrincipal" href="mailto:josec.devop@gmail.com">josec.devop@gmail.com</a></li>
+          <li><a class="boton" href="https://www.linkedin.com/in/josecarlos-sosa/" target="_blank" rel="noopener me">LinkedIn ↗<span class="oculto">, se abre en una pestaña nueva</span></a></li>
+          <li><a class="boton" href="https://github.com/JcbTc26" target="_blank" rel="noopener me">GitHub ↗<span class="oculto">, se abre en una pestaña nueva</span></a></li>
+        </ul>
+      </div>
     </section>
   </main>
 
-  <!-- ** Pie de página y enlaces a perfiles profesionales ** -->
-  <hr class="separador">
-  <footer id="pie"><p class="lista">Diseñado y desarrollado por José Carlos Sosa Medina · © 2026</p><ul id="marcoLogosRedes" aria-label="Enlaces profesionales"><li><a href="https://www.linkedin.com/in/jos%C3%A9-carlos-sosa-medina/" target="_blank" rel="noopener noreferrer" aria-label="Perfil de LinkedIn" class="linksContacto"><img src="assets/img/linkedin (1).png" alt="" class="logoSocial" loading="lazy"></a></li><li><a href="https://github.com/JcbTc26" target="_blank" rel="noopener noreferrer" aria-label="Perfil de GitHub" class="linksContacto"><img src="assets/svg/github_dark.svg" alt="" class="logoSocial" loading="lazy"></a></li><li><a href="mailto:josecarlosnba2012@gmail.com" aria-label="Enviar correo electrónico" class="linksContacto"><img src="assets/img/gmail.png" alt="" class="logoSocial" loading="lazy"></a></li></ul></footer>
-
-  <!-- ** Bootstrap: componentes y utilidades del sitio ** -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-</body></html>
+  <footer class="pie">
+    <div class="ancho"><p>Diseñado y desarrollado por José Carlos Sosa Medina · © 2026</p></div>
+  </footer>
+</body>
+</html>
