@@ -194,6 +194,8 @@ h3 { font-size: 1.15rem; }
 .pasos { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; counter-reset: paso; }
 .pasos li { border-top: 2px solid var(--cian); padding-top: 0.9rem; counter-increment: paso; }
 .pasos h3::before { content: counter(paso) ". "; color: var(--cian); }
+.pasos--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-bottom: 1.5rem; }
+.nota { margin-bottom: 0; }
 .pasos p { color: var(--texto-suave); font-size: 0.95rem; margin-top: 0.35rem; }
 
 /* ===== Experiencia y formación ===== */
