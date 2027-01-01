@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ENCLARO | Diagnóstico financiero personal y familiar</title>
+  <meta name="description" content="Ficha de ENCLARO, aplicación web progresiva en beta para evaluar la salud financiera personal y familiar, sin registro ni conexión bancaria.">
+  <meta name="theme-color" content="#0a1628">
+  <link rel="canonical" href="https://jcsosamedinadev.netlify.app/proyectos/enclaro.html">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:title" content="ENCLARO | Diagnóstico financiero personal y familiar">
+  <meta property="og:description" content="Aplicación web progresiva en beta para evaluar la salud financiera personal y familiar, sin registro ni conexión bancaria.">
+  <meta property="og:url" content="https://jcsosamedinadev.netlify.app/proyectos/enclaro.html">
+  <meta property="og:image" content="https://jcsosamedinadev.netlify.app/assets/img/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../assets/svg/developer-ia-favicon.svg">
+  <link rel="stylesheet" href="../css/style.css">
+  <!-- "defer": el script se ejecuta con el documento ya leído y no frena la carga. -->
+  <script src="../js/anio.js" defer></script>
+</head>
+<body class="ficha">
+  <a href="#contenido" class="saltar">Ir al contenido principal</a>
+  <header class="barra">
+    <div class="ancho barraInterior">
+      <a class="marca" href="../index.html">Josec<span>.</span>Devop<span class="oculto"> · Inicio</span></a>
+      <nav aria-label="Secciones">
+        <ul>
+          <li><a href="../index.html#apps">Apps</a></li>
+          <li><a href="../index.html#proyectos">Web</a></li>
+          <li><a href="../index.html#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo">
+      <div class="ancho heroInterior">
+        <a class="volver" href="../index.html#proyectos">← Volver a los proyectos web</a>
+        <p class="estado">Proyecto propio en beta web</p>
+        <h1 id="titulo" class="conIcono"><img src="../assets/img/apps/enclaro/icono.svg" alt="" width="48" height="48">ENCLARO</h1>
+        <p class="entradilla">Diagnóstico financiero personal y familiar: una aplicación web progresiva para ver con tus propias cifras cuánto entra, cuánto sale y dónde puede haber un problema.</p>
+        <ul class="etiquetas" aria-label="Tecnologías">
+          <li>Astro</li>
+          <li>React</li>
+          <li>TypeScript</li>
+          <li>PWA</li>
+          <li>Zod</li>
+          <li>Vitest</li>
+          <li>Playwright</li>
+          <li>Netlify</li>
+        </ul>
+        <div class="acciones accionesFicha">
+          <a class="boton botonPrincipal" href="https://enclaro-staging.netlify.app/" target="_blank" rel="noopener">Probar aplicación ↗<span class="oculto">, se abre en una pestaña nueva</span></a>
+          <!-- Rama "staging": es la que está publicada en la beta. "main" va por detrás. -->
+          <a class="boton" href="https://github.com/JcbTc26/finanza-ENCLARO-App/tree/staging" target="_blank" rel="noopener">Ver código en GitHub ↗<span class="oculto">, se abre en una pestaña nueva</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="capturas">
+      <div class="ancho">
+        <h2 id="capturas">Capturas</h2>
+        <!-- Capturas tomadas de la beta publicada. Todas las cifras son inventadas. -->
+        <p class="intro">Pantallas reales de la beta, con datos financieros ficticios.</p>
+        <div class="galeria">
+          <figure><img src="../assets/img/apps/enclaro/inicio.webp" alt="ENCLARO: portada con un ejemplo de resumen financiero" width="540" height="960" loading="lazy" decoding="async"><figcaption>Portada</figcaption></figure>
+          <figure><img src="../assets/img/apps/enclaro/modos.webp" alt="ENCLARO: elección entre finanzas personales, familiares o ambas" width="540" height="960" loading="lazy" decoding="async"><figcaption>Tipo de evaluación</figcaption></figure>
+          <figure><img src="../assets/img/apps/enclaro/cuestionario.webp" alt="ENCLARO: pregunta del cuestionario sobre la convivencia" width="540" height="960" loading="lazy" decoding="async"><figcaption>Cuestionario</figcaption></figure>
+          <figure><img src="../assets/img/apps/enclaro/diagnostico.webp" alt="ENCLARO: diagnóstico con margen mensual y meses cubiertos" width="540" height="960" loading="lazy" decoding="async"><figcaption>Diagnóstico</figcaption></figure>
+          <figure><img src="../assets/img/apps/enclaro/plan.webp" alt="ENCLARO: plan de mejora financiera con su aviso educativo" width="540" height="960" loading="lazy" decoding="async"><figcaption>Plan de mejora</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="problema">
+      <div class="ancho">
+        <h2 id="problema">Problema y destinatarios</h2>
+        <p class="intro">Muchas personas no tienen claro su margen mensual ni cuánto aguantarían ante un imprevisto. ENCLARO está pensada para quienes quieren revisar sus cuentas, solas o en un hogar, sin dar su correo ni conectar el banco.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="funciones">
+      <div class="ancho">
+        <h2 id="funciones">Qué incluye la beta</h2>
+        <ul class="puntos">
+          <li>Evaluación personal, del hogar o combinada.</li>
+          <li>Cuestionario adaptativo, que pregunta solo lo que corresponde a cada situación.</li>
+          <li>Motores de cálculo, detección y diagnóstico: margen mensual, cobertura, prioridades con su evidencia y puntos fuertes.</li>
+          <li>Análisis del gasto según el contexto y plan de mejora por etapas, con opciones educativas.</li>
+          <li>Simulaciones financieras hipotéticas que no modifican las respuestas.</li>
+          <li>Español de España e inglés.</li>
+        </ul>
+        <p class="intro nota avisoFicha">Es una herramienta educativa: no ofrece asesoramiento ni recomienda productos.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="privacidad">
+      <div class="ancho">
+        <h2 id="privacidad">Privacidad desde la arquitectura</h2>
+        <ul class="puntos">
+          <li>Sitio estático: sin registro, servidor de aplicación, base de datos ni conexión bancaria.</li>
+          <li>Las respuestas viven solo en la memoria de la página y se pierden al recargar o cerrar.</li>
+          <li>La aplicación no envía las respuestas; en el dispositivo solo guarda el idioma elegido.</li>
+          <li>Sin analítica ni rastreo. La caché sin conexión contiene solo archivos de la aplicación.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="desarrollo">
+      <div class="ancho">
+        <h2 id="desarrollo">Cómo está hecho</h2>
+        <ul class="puntos">
+          <li>Astro para las páginas estáticas, React para las partes interactivas y TypeScript estricto.</li>
+          <li>La lógica financiera está separada de la interfaz y se comprueba con Vitest.</li>
+          <li>Recorridos de extremo a extremo y comprobaciones de accesibilidad con Playwright.</li>
+          <li>Interfaz adaptable e instalable como PWA, que funciona sin conexión tras la primera visita.</li>
+          <li>Validación en un móvil Android físico (Pixel 8 Pro).</li>
+          <li>Despliegue continuo: cada cambio enviado a la rama de pruebas de GitHub se publica en Netlify.</li>
+          <li>Desarrollo asistido por IA, con revisión de cambios en Git.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Estado real del proyecto: revisar este bloque cada vez que cambie la beta. -->
+    <section class="seccion" aria-labelledby="estado-titulo">
+      <div class="ancho">
+        <h2 id="estado-titulo">Estado actual</h2>
+        <ul class="puntos">
+          <li><strong>Disponible:</strong> beta web pública en un entorno de pruebas. No es todavía la versión final.</li>
+          <li><strong>Experimental, no disponible:</strong> puntuación y planificación financiera futura, solo en desarrollo.</li>
+          <li><strong>Pendiente:</strong> revisión financiera y legal, y pruebas con personas, lectores de pantalla y dispositivos Apple.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="pie">
+    <div class="ancho">
+      <p>Diseñado y desarrollado por José Carlos Sosa Medina · © <span data-anio>2027</span></p>
+      <!-- Apoyo voluntario: un enlace simple, sin SDK, rastreo ni avisos emergentes. -->
+      <p>Si alguna de mis aplicaciones te resulta útil, puedes apoyar voluntariamente su desarrollo. <a href="https://ko-fi.com/josecarlosdev" target="_blank" rel="noopener noreferrer">Apoyar mis proyectos ↗<span class="oculto">, Jose Carlos Dev en Ko-fi, se abre en una pestaña nueva</span></a></p>
+    </div>
+  </footer>
+</body>
+</html>

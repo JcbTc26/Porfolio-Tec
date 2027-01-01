@@ -21,6 +21,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/svg/developer-ia-favicon.svg">
   <link rel="stylesheet" href="css/style.css">
+  <!-- Actualiza el año del pie; "defer" evita que frene la carga. -->
+  <script src="js/anio.js" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -129,6 +131,23 @@
           </div>
         </article>
 
+        <!-- ENCLARO: proyecto propio destacado. Va justo después de KÄRN y antes de los formativos. -->
+        <article class="caso" aria-labelledby="enclaro-title">
+          <img src="assets/img/proyectos/enclaro.webp" alt="Portada de la aplicación ENCLARO con un ejemplo de resumen financiero" width="1280" height="720" loading="lazy" decoding="async">
+          <div class="casoTexto">
+            <p class="estado">Proyecto propio en beta web</p>
+            <h3 id="enclaro-title" class="conIcono"><img src="assets/img/apps/enclaro/icono.svg" alt="" width="32" height="32" loading="lazy">ENCLARO</h3>
+            <p class="subtitulo">Diagnóstico financiero personal y familiar</p>
+            <p>Aplicación web progresiva que permite evaluar la salud financiera personal y familiar mediante un cuestionario adaptativo, un diagnóstico y un plan de mejora, sin registro ni conexión bancaria.</p>
+            <ul class="etiquetas" aria-label="Tecnologías de ENCLARO"><li>Astro</li><li>React</li><li>TypeScript</li><li>PWA</li><li>Vitest</li><li>Playwright</li></ul>
+            <div class="acciones">
+              <a class="boton botonPrincipal" href="proyectos/enclaro.html">Ficha de ENCLARO</a>
+              <a class="boton" href="https://enclaro-staging.netlify.app/" target="_blank" rel="noopener">Probar aplicación ↗<span class="oculto">, se abre en una pestaña nueva</span></a>
+              <a class="boton" href="https://github.com/JcbTc26/finanza-ENCLARO-App/tree/staging" target="_blank" rel="noopener">Ver código en GitHub ↗<span class="oculto">, se abre en una pestaña nueva</span></a>
+            </div>
+          </div>
+        </article>
+
         <ul class="rejilla rejilla--3">
           <li class="tarjeta proyecto">
             <img src="assets/img/proyectos/quiz.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
@@ -176,9 +195,9 @@
       <div class="ancho">
         <h2 id="herramientas-title">Herramientas y tecnologías</h2>
         <ul class="rejilla rejilla--3">
-          <li class="tarjeta"><h3>Web</h3><p>HTML5, CSS3 (Flexbox y Grid), JavaScript, Bootstrap y diseño responsive. Angular a nivel básico, en aprendizaje.</p></li>
+          <li class="tarjeta"><h3>Web</h3><p>HTML5, CSS3 (Flexbox y Grid), JavaScript, Bootstrap y diseño responsive. Astro, React con TypeScript y aplicaciones web progresivas (PWA), aplicados en ENCLARO. Angular a nivel básico, en aprendizaje.</p></li>
           <li class="tarjeta"><h3>Apps y juegos</h3><p>TypeScript, React Native con Expo, Capacitor, Phaser y SQLite, aplicados en Temvi y Gem Race Arena.</p></li>
-          <li class="tarjeta"><h3>Flujo de trabajo</h3><p>Git, GitHub, Codex, Claude, revisión de cambios y pruebas.</p></li>
+          <li class="tarjeta"><h3>Flujo de trabajo</h3><p>Git, GitHub, Codex, Claude y revisión de cambios. Pruebas con Vitest y Playwright, y despliegue continuo en Netlify.</p></li>
           <li class="tarjeta"><h3>Ecommerce y CMS</h3><p>Shopify, WordPress y PrestaShop: temas, contenidos y productos.</p></li>
           <li class="tarjeta"><h3>Marketing digital</h3><p>Meta Ads, Google Ads, Klaviyo, email marketing, automatización, analítica digital y Adobe Photoshop.</p></li>
           <li class="tarjeta"><h3>IT y redes</h3><p>Fundamentos de TCP/IP y LAN, hardware básico y equipos de impresión digital.</p></li>
@@ -228,7 +247,11 @@
   </main>
 
   <footer class="pie">
-    <div class="ancho"><p>Diseñado y desarrollado por José Carlos Sosa Medina · © 2026</p></div>
+    <div class="ancho">
+      <p>Diseñado y desarrollado por José Carlos Sosa Medina · © <span data-anio>2027</span></p>
+      <!-- Apoyo voluntario: un enlace simple, sin SDK, rastreo ni avisos emergentes. -->
+      <p>Si alguna de mis aplicaciones te resulta útil, puedes apoyar voluntariamente su desarrollo. <a href="https://ko-fi.com/josecarlosdev" target="_blank" rel="noopener noreferrer">Apoyar mis proyectos ↗<span class="oculto">, Jose Carlos Dev en Ko-fi, se abre en una pestaña nueva</span></a></p>
+    </div>
   </footer>
 </body>
 </html>

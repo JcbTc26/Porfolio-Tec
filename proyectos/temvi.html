@@ -16,6 +16,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="../assets/svg/developer-ia-favicon.svg">
   <link rel="stylesheet" href="../css/style.css">
+  <!-- Actualiza el año del pie; "defer" evita que frene la carga. -->
+  <script src="../js/anio.js" defer></script>
 </head>
 <body class="ficha">
   <a href="#contenido" class="saltar">Ir al contenido principal</a>
@@ -99,7 +101,11 @@
     </section>
   </main>
   <footer class="pie">
-    <div class="ancho"><p>Diseñado y desarrollado por José Carlos Sosa Medina · © 2026</p></div>
+    <div class="ancho">
+      <p>Diseñado y desarrollado por José Carlos Sosa Medina · © <span data-anio>2027</span></p>
+      <!-- Apoyo voluntario: un enlace simple, sin SDK, rastreo ni avisos emergentes. -->
+      <p>Si alguna de mis aplicaciones te resulta útil, puedes apoyar voluntariamente su desarrollo. <a href="https://ko-fi.com/josecarlosdev" target="_blank" rel="noopener noreferrer">Apoyar mis proyectos ↗<span class="oculto">, Jose Carlos Dev en Ko-fi, se abre en una pestaña nueva</span></a></p>
+    </div>
   </footer>
 </body>
 </html>

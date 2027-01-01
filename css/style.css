@@ -179,6 +179,11 @@ h3 { font-size: 1.15rem; }
 }
 .caso > img, .proyecto img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; }
 .casoTexto { display: flex; flex-direction: column; align-items: flex-start; gap: 0.75rem; }
+/* Título acompañado del icono oficial del proyecto (ENCLARO). El icono trae
+   fondo blanco, así que se redondea para integrarlo en el tema oscuro. */
+.conIcono { display: flex; align-items: center; gap: 0.6rem; }
+.conIcono img { border-radius: 8px; flex-shrink: 0; }
+.subtitulo { color: var(--cian-claro); font-weight: 600; }
 .puntos { list-style: disc; padding-left: 1.2rem; }
 .puntos li::marker { color: var(--cian); }
 
@@ -207,6 +212,7 @@ h3 { font-size: 1.15rem; }
 .linea .fecha { font-size: 0.85rem; color: var(--cian-claro); }
 
 .contacto .boton { max-width: 100%; }
+/* El enlace de apoyo es discreto a propósito: mismo tamaño y color que el pie. */
 .pie { border-top: 1px solid var(--borde); padding-block: 1.5rem; color: var(--texto-suave); font-size: 0.9rem; }
 
 /* ===== Ficha de proyecto ===== */
@@ -216,6 +222,9 @@ h3 { font-size: 1.15rem; }
 .galeria { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 1.25rem; }
 .galeria figcaption { color: var(--texto-suave); font-size: 0.9rem; margin-top: 0.5rem; }
 .ficha .puntos { max-width: 70ch; }
+.accionesFicha { margin-top: 1.25rem; }
+/* Aviso bajo una lista: recupera el espacio que .nota quita por debajo. */
+.avisoFicha { margin-top: 1rem; }
 
 /* ===== Responsive ===== */
 @media (max-width: 900px) {
