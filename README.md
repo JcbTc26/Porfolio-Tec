@@ -11,11 +11,13 @@ Portafolio personal de desarrollo web, Android y tecnologías aplicadas al ecomm
 - **Temvi:** aplicación Android de organización personal, en beta cerrada.
 - **Gem Race Arena:** juego Android de puzles y estrategia, en beta cerrada.
 - **KÄRN:** ecommerce real desarrollado sobre Shopify.
+- **ENCLARO:** diagnóstico financiero personal y familiar, aplicación web progresiva en beta ([probar](https://enclaro-staging.netlify.app/)).
 - **Proyectos web:** Quiz HTML/CSS/JavaScript, Titan Fitness Club y Nova Project.
 
 ## Tecnologías del portafolio
 
 - HTML5 semántico y CSS3.
+- Un pequeño script de JavaScript para el año del pie.
 - Diseño responsive y accesibilidad.
 - Git y GitHub.
 - Despliegue en Netlify.

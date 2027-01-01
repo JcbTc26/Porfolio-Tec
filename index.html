@@ -4,10 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>José Carlos Sosa Medina | Desarrollador web y Android</title>
+  <!-- SEO: descripción que muestran los buscadores. -->
   <meta name="description" content="Portfolio de José Carlos Sosa Medina, desarrollador web y Android en Madrid con desarrollo asistido por IA: apps en beta cerrada, proyectos web y ecommerce con Shopify.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#0a1628">
+  <!-- Dirección oficial, para que los buscadores no dupliquen la página. -->
   <link rel="canonical" href="https://jcsosamedinadev.netlify.app/">
+  <!-- Open Graph y Twitter: vista previa al compartir el enlace (exige direcciones absolutas). -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_ES">
   <meta property="og:site_name" content="José Carlos Sosa Medina">
@@ -23,6 +26,7 @@
   <link rel="stylesheet" href="css/style.css">
   <!-- Actualiza el año del pie; "defer" evita que frene la carga. -->
   <script src="js/anio.js" defer></script>
+  <!-- Datos estructurados para buscadores. Mantener iguales a los datos visibles de la página. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,8 +42,10 @@
   </script>
 </head>
 <body>
+  <!-- Accesibilidad: permite saltar la navegación con el teclado. -->
   <a href="#contenido" class="saltar">Ir al contenido principal</a>
 
+  <!-- Barra de navegación: los enlaces apuntan a los id de cada sección. -->
   <header class="barra">
     <div class="ancho barraInterior">
       <a class="marca" href="#inicio">Josec<span>.</span>Devop<span class="oculto"> · Inicio</span></a>
@@ -57,6 +63,7 @@
 
   <main id="contenido">
 
+    <!-- Presentación: quién soy y las tres acciones principales para quien selecciona personal. -->
     <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="ancho heroInterior">
         <div class="heroTexto">
@@ -69,10 +76,12 @@
             <a class="boton" href="#contacto">Contactar</a>
           </div>
         </div>
+        <!-- Es la imagen principal: se carga con prioridad alta y sin "lazy". -->
         <img class="heroFoto" src="assets/img/foto-perfil.webp" alt="Retrato de José Carlos Sosa Medina en su puesto de trabajo" width="560" height="560" fetchpriority="high">
       </div>
     </section>
 
+    <!-- Aplicaciones Android. width y height en las imágenes reservan el hueco y evitan saltos al cargar. -->
     <section class="seccion" id="apps" aria-labelledby="apps-title">
       <div class="ancho">
         <h2 id="apps-title">Aplicaciones Android</h2>
@@ -110,6 +119,7 @@
       </div>
     </section>
 
+    <!-- Proyectos web: primero los propios (destacados) y después los formativos. -->
     <section class="seccion" id="proyectos" aria-labelledby="proyectos-title">
       <div class="ancho">
         <h2 id="proyectos-title">Proyectos web</h2>
@@ -177,6 +187,7 @@
       </div>
     </section>
 
+    <!-- Método de trabajo con IA, en pasos ordenados. -->
     <section class="seccion" id="metodo" aria-labelledby="metodo-title">
       <div class="ancho">
         <h2 id="metodo-title">Desarrollo asistido por IA</h2>
@@ -191,6 +202,7 @@
       </div>
     </section>
 
+    <!-- Tecnologías: incluir solo las que se puedan demostrar con un proyecto o formación. -->
     <section class="seccion" id="herramientas" aria-labelledby="herramientas-title">
       <div class="ancho">
         <h2 id="herramientas-title">Herramientas y tecnologías</h2>
@@ -205,6 +217,7 @@
       </div>
     </section>
 
+    <!-- Experiencia y formación, de lo más reciente a lo más antiguo. Deben coincidir con el CV. -->
     <section class="seccion" id="experiencia" aria-labelledby="experiencia-title">
       <div class="ancho dosColumnas">
         <div>
@@ -226,6 +239,7 @@
       </div>
     </section>
 
+    <!-- Resumen del perfil profesional. -->
     <section class="seccion" id="sobre-mi" aria-labelledby="sobre-mi-title">
       <div class="ancho">
         <h2 id="sobre-mi-title">Perfil profesional</h2>
@@ -233,6 +247,7 @@
       </div>
     </section>
 
+    <!-- Contacto. rel="me" indica que los perfiles enlazados son míos. -->
     <section class="seccion contacto" id="contacto" aria-labelledby="contacto-title">
       <div class="ancho">
         <h2 id="contacto-title">Contacto</h2>
